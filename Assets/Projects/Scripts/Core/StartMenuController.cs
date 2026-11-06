@@ -1,0 +1,91 @@
+
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+
+public class StartMenuController : MonoBehaviour
+{
+    [Header("UI")]
+    [SerializeField] private Button loadGameButton;
+    [SerializeField] private GameObject newGameConfirmPanel;
+
+    [Header("Scene")]
+    [SerializeField] private string mainSceneName = "Main";
+
+    private void Start()
+    {
+        // 저장 데이터 존재 여부 확인
+        bool hasSave =
+            GameDataManager.Instance.HasValidSave(out string error);
+        // 저장 데이터가 없으면 Load 버튼 비활성화
+        if (loadGameButton != null)
+        {
+            loadGameButton.interactable = hasSave;
+        }
+
+        if (newGameConfirmPanel != null)
+        {
+            newGameConfirmPanel.SetActive(false);
+        }
+        Debug.Log(hasSave
+            ? "저장된 게임 데이터가 있습니다."
+            : "새로운 게임을 시작할 수 있습니다.");
+    }
+    
+    // New Game 버튼
+    public void OnClickNewGame()
+    {
+        // 기존 데이터가 있다면 덮어쓰기 확인
+        if (LocalSaveSystem.HasSaveFile)
+        {
+            newGameConfirmPanel.SetActive(true);
+            return;
+        }
+
+        StartNewGame();
+    }
+
+    // 새 게임 생성 및 이동
+    public void StartNewGame()
+    {
+        if (!GameDataManager.Instance.CreateNewGame(
+            "Player", out string error))
+        {
+            Debug.LogError(error);
+            return;
+        }
+        SceneManager.LoadScene(mainSceneName);
+    }
+    
+    // 기존 데이터 불러오기
+    public void OnClickLoadGame()
+    {
+        if (!GameDataManager.Instance.LoadGame(out string error))
+        {
+            Debug.LogError(error);
+            loadGameButton.interactable = false;
+            return;
+        }
+        SceneManager.LoadScene(mainSceneName);
+    }
+
+    // 새 게임 덮어쓰기 확인
+    public void OnConfirmNewGame()
+    {
+        newGameConfirmPanel.SetActive(false);
+        StartNewGame();
+    }
+
+    // 취소
+    public void OnCancelNewGame()
+    {
+        newGameConfirmPanel.SetActive(false);
+    }
+
+    // 게임 종료
+    public void ExitGame()
+    {
+        Application.Quit();
+        Debug.Log("게임 종료");
+    }
+}
