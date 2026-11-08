@@ -8,6 +8,7 @@ public class StartMenuController : MonoBehaviour
     [Header("UI")]
     [SerializeField] private Button loadGameButton;
     [SerializeField] private GameObject newGameConfirmPanel;
+    [SerializeField] private GameObject settingsPanel;  
 
     [Header("Scene")]
     [SerializeField] private string mainSceneName = "Main";
@@ -76,6 +77,24 @@ public class StartMenuController : MonoBehaviour
         StartNewGame();
     }
 
+    // 설정창 열기
+    public void OnClickSettings()
+    {
+        if (settingsPanel != null)
+        {
+            settingsPanel.SetActive(true);
+        }
+    }
+
+    // 설정창 닫기
+    public void OnClickCloseSettings()
+    {
+        if (settingsPanel != null)
+        {
+            settingsPanel.SetActive(false);
+        }
+    }
+
     // 취소
     public void OnCancelNewGame()
     {
@@ -86,6 +105,5 @@ public class StartMenuController : MonoBehaviour
     public void ExitGame()
     {
         Application.Quit();
-        Debug.Log("게임 종료");
     }
 }
