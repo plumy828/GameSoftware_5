@@ -67,6 +67,70 @@ public class GameDataManager : MonoBehaviour
         }
         return LocalSaveSystem.Save(CurrentData, out error);
     }
+
+    public BuildingPurchaseResult TryPurchaseBuilding(
+        string buildingId,
+        int price,
+        out string error)
+    {
+        error = null;
+
+        if (CurrentData == null)
+        {
+            error = "현재 게임 데이터가 없습니다.";
+            return BuildingPurchaseResult.NoSaveData;
+        }
+
+        if (string.IsNullOrWhiteSpace(buildingId) || price <= 0)
+        {
+            error = "상품 정보가 올바르지 않습니다.";
+            return BuildingPurchaseResult.InvalidProduct;
+        }
+
+        if (CurrentData.HasBuilding(buildingId))
+        {
+            error = "이미 보유한 건물입니다.";
+            return BuildingPurchaseResult.AlreadyOwned;
+        }
+
+        if (CurrentData.Coins < price)
+        {
+            error = "보유 코인이 부족합니다.";
+            return BuildingPurchaseResult.InsufficientCoins;
+        }
+
+        if (!CurrentData.TrySpendCoins(price))
+        {
+            error = "코인 차감에 실패했습니다.";
+            return BuildingPurchaseResult.SaveFailed;
+        }
+
+        if (!CurrentData.AddBuilding(buildingId))
+        {
+            CurrentData.AddCoins(price);
+            error = "건물 보유 정보 등록에 실패했습니다.";
+            return BuildingPurchaseResult.InvalidProduct;
+        }
+
+        if (SaveGame(out error))
+            return BuildingPurchaseResult.Success;
+
+        string saveError = error;
+        CurrentData.RemoveBuilding(buildingId);
+        CurrentData.AddCoins(price);
+
+        if (!SaveGame(out string rollbackError))
+        {
+            error = saveError + " 구매 취소 상태 저장에도 실패했습니다: " + rollbackError;
+            Debug.LogError(error, this);
+        }
+        else
+        {
+            error = "구매 정보를 저장하지 못해 구매를 취소했습니다: " + saveError;
+        }
+
+        return BuildingPurchaseResult.SaveFailed;
+    }
     
     // 모바일 앱이 백그라운드로 이동할 때 저장
     private void OnApplicationPause(bool pauseStatus)

@@ -102,6 +102,12 @@ public class SaveData
 
         return true;
     }
+
+    public bool RemoveBuilding(string buildingId)
+    {
+        return ownedBuildingIds != null &&
+               ownedBuildingIds.Remove(buildingId);
+    }
     
     // 배경 보유 여부
     public bool HasBackground(string backgroundId)
