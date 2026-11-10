@@ -706,6 +706,7 @@ GameObject:
   - component: {fileID: 795946782}
   - component: {fileID: 795946781}
   - component: {fileID: 795946784}
+  - component: {fileID: 795946784}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera

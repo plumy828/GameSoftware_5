@@ -21,6 +21,8 @@ public class SaveData
     [SerializeField] private string createdAtUtc;
     [SerializeField] private string lastSavedAtUtc;
     
+    [SerializeField] private bool hasSeenStoryIntro = false;
+    
     // 외부에서 데이터를 읽을 수 있도록 공개
     public int SaveVersion => saveVersion;
 
@@ -37,7 +39,8 @@ public class SaveData
 
     public string CreatedAtUtc => createdAtUtc;
     public string LastSavedAtUtc => lastSavedAtUtc;
-
+    
+    public bool HasSeenStoryIntro => hasSeenStoryIntro;
 
     // 새로운 게임 데이터 생성
     public static SaveData CreateNew(string playerName)
@@ -90,7 +93,7 @@ public class SaveData
     // 건물 추가
     public bool AddBuilding(string buildingId)
     {
-        if (string.IsNullOrWhiteSpace(buildingId))
+        if (string.IsNullOrEmpty(buildingId))
             return false;
 
         if (HasBuilding(buildingId))
@@ -99,7 +102,6 @@ public class SaveData
         ownedBuildingIds ??= new List<string>();
 
         ownedBuildingIds.Add(buildingId);
-
         return true;
     }
 
@@ -128,7 +130,6 @@ public class SaveData
         ownedBackgroundIds ??= new List<string>();
 
         ownedBackgroundIds.Add(backgroundId);
-
         return true;
     }
     
@@ -150,5 +151,11 @@ public class SaveData
     public void UpdateSavedTime()
     {
         lastSavedAtUtc = DateTime.UtcNow.ToString("o");
+    }
+    
+    // 스토리 열람 완료 처리
+    public void MarkStoryIntroSeen()
+    {
+        hasSeenStoryIntro = true;
     }
 }

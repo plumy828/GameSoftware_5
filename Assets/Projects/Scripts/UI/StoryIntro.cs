@@ -66,6 +66,25 @@ public class StoryIntro : MonoBehaviour
             enabled = false;
             return;
         }
+        
+        // 이미 스토리를 읽었다면 인트로 생략
+        if (GameDataManager.Instance != null &&
+            GameDataManager.Instance.CurrentData != null)
+        {
+            if (GameDataManager.Instance.CurrentData.HasSeenStoryIntro)
+            {
+                introRoot.SetActive(false);
+                finished = true;
+
+                Debug.Log("이미 읽은 스토리입니다. 인트로를 생략합니다.");
+                return;
+            }
+        }
+        else
+        {
+            Debug.LogError("게임 데이터가 없습니다.");
+            return;
+        }
 
         // 이야기 순서대로 이미지를 저장합니다.
         pictures = new Sprite[]
@@ -158,6 +177,14 @@ public class StoryIntro : MonoBehaviour
             return;
 
         finished = true;
+        
+        // 스토리 열람 완료 정보를 저장
+        GameDataManager.Instance.CurrentData.MarkStoryIntroSeen();
+
+        if (!GameDataManager.Instance.SaveGame(out string error))
+        {
+            Debug.LogError("스토리 열람 정보 저장 실패: " + error);
+        }
 
         // 게임 스크립트를 인트로 시작 전 상태로 되돌립니다.
         for (int i = 0; i < previousScriptStates.Length; i++)
