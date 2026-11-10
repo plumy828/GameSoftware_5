@@ -1,18 +1,18 @@
-using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class CoinBalanceDisplay : MonoBehaviour
 {
-    [SerializeField] private TMP_Text coinText;
+    [SerializeField] private Text coinText;
 
     private void Awake()
     {
         if (coinText == null)
-            coinText = GetComponent<TMP_Text>();
+            coinText = GetComponent<Text>();
 
         if (coinText == null)
         {
-            Debug.LogError("CoinBalanceDisplay requires a TMP text component.", this);
+            Debug.LogError("CoinBalanceDisplay requires a UI Text component.", this);
             enabled = false;
         }
     }
@@ -24,7 +24,7 @@ public class CoinBalanceDisplay : MonoBehaviour
             : null;
 
         int coins = saveData != null ? saveData.Coins : 0;
-        string displayText = $"Coins  {coins}";
+        string displayText = coins.ToString();
 
         if (coinText.text != displayText)
             coinText.text = displayText;
