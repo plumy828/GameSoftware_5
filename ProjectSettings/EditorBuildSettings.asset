@@ -6,7 +6,22 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Projects/Scenes/Start.unity
+    guid: de1f145bfd3d8e24292df6ec331ce909
+  - enabled: 1
     path: Assets/Projects/Scenes/Main.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Projects/Scenes/Shop.unity
+    guid: f03b838b5311b7749851e3732d6a0bf9
+  - enabled: 1
+    path: Assets/Projects/Scenes/Games/Magician.unity
+    guid: 976c8f236f1aaaf4f8e5c1855a213c3d
+  - enabled: 1
+    path: Assets/Projects/Scenes/Games/Snake_Charmer.unity
+    guid: b9b7417648aa7214aa08f6675f4ace93
+  - enabled: 1
+    path: Assets/Projects/Scenes/Games/Acrobat.unity
+    guid: 42e0939e8203e3b43b2991c53de63e37
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
