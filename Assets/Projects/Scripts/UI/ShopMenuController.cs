@@ -36,9 +36,11 @@ public class ShopMenuController : MonoBehaviour
     {
         facilitiesCG.alpha = 1;
         facilitiesCG.interactable = true;
+        facilitiesCG.blockRaycasts = true;
 
         themesCG.alpha = 0;
         themesCG.interactable = false;
+        themesCG.blockRaycasts = false;
     }
 
     // 구매 그룹 중 텐트 업그레이드 탭 버튼을 눌렀을 때 콜백함수
@@ -82,9 +84,11 @@ public class ShopMenuController : MonoBehaviour
     {
         facilitiesCG.alpha = 1;
         facilitiesCG.interactable = true;
+        facilitiesCG.blockRaycasts = true;
 
         themesCG.alpha = 0;
         themesCG.interactable = false;
+        themesCG.blockRaycasts = false;
     }
 
     // 섹션 그룹 중 테마 탭 버튼을 눌렀을 때 콜백함수
@@ -92,8 +96,10 @@ public class ShopMenuController : MonoBehaviour
     {
         facilitiesCG.alpha = 0;
         facilitiesCG.interactable = false;
+        facilitiesCG.blockRaycasts = false;
 
         themesCG.alpha = 1;
         themesCG.interactable = true;
+        themesCG.blockRaycasts = true;
     }
 }
