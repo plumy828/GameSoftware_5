@@ -34,7 +34,11 @@ public class ShopMenuController : MonoBehaviour
     // 초기 생성자
     private void Start()
     {
+        facilitiesCG.alpha = 1;
+        facilitiesCG.interactable = true;
 
+        themesCG.alpha = 0;
+        themesCG.interactable = false;
     }
 
     // 구매 그룹 중 텐트 업그레이드 탭 버튼을 눌렀을 때 콜백함수
@@ -76,12 +80,20 @@ public class ShopMenuController : MonoBehaviour
     // 섹션 그룹 중 건물 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickFacilitiesButton()
     {
+        facilitiesCG.alpha = 1;
+        facilitiesCG.interactable = true;
 
+        themesCG.alpha = 0;
+        themesCG.interactable = false;
     }
 
     // 섹션 그룹 중 테마 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickThemesButton()
     {
+        facilitiesCG.alpha = 0;
+        facilitiesCG.interactable = false;
 
+        themesCG.alpha = 1;
+        themesCG.interactable = true;
     }
 }
