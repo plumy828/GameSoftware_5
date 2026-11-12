@@ -47,14 +47,7 @@
 .vs/
 
 # VS Code 설정 무시
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/*.code-snippets
-!*.code-workspace
-*.vsix
+.vscode/
 
 # Gradle cache directory
 .gradle/
