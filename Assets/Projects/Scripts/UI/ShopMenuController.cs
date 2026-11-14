@@ -1,6 +1,5 @@
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.UIElements;
+using UnityEngine.SceneManagement;
 
 public class ShopMenuController : MonoBehaviour
 {
@@ -12,24 +11,20 @@ public class ShopMenuController : MonoBehaviour
     [Header("Main")]
     [SerializeField] private CanvasGroup buyablesCG;
     [SerializeField] private CanvasGroup sectionsCG;
+    [SerializeField] private GameObject backBtn;
 
     [Header("Buyables")]
     [SerializeField] private CanvasGroup facilitiesCG;
-    [SerializeField] private CanvasGroup themesCG;
-
-    [Header("Facilities")]
-    [SerializeField] private GameObject upTentButton;
-    [SerializeField] private GameObject upMerryButton;
-    [SerializeField] private GameObject upTicketButton;
-
-    [Header("Themes")]
-    [SerializeField] private GameObject changeBGButton;
-    [SerializeField] private GameObject changeIconButton;
-    [SerializeField] private GameObject changeFacButton;
 
     [Header("Sections")]
-    [SerializeField] private GameObject facilitiesButton;
-    [SerializeField] private GameObject themesButton;
+    [SerializeField] private GameObject facilitiesBtn;
+
+    [Header("Facilities")]
+    [SerializeField] private GameObject upMerryBtn;
+    [SerializeField] private GameObject upPopcornBtn;
+    [SerializeField] private GameObject upSweetBtn;
+    [SerializeField] private GameObject upTaroBtn;
+    [SerializeField] private GameObject upTicketBtn;
 
     // 초기 생성자
     private void Start()
@@ -37,46 +32,6 @@ public class ShopMenuController : MonoBehaviour
         facilitiesCG.alpha = 1;
         facilitiesCG.interactable = true;
         facilitiesCG.blocksRaycasts = true;
-
-        themesCG.alpha = 0;
-        themesCG.interactable = false;
-        themesCG.blocksRaycasts = false;
-    }
-
-    // 구매 그룹 중 텐트 업그레이드 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickUpTentButton()
-    {
-
-    }
-
-    // 구매 그룹 중 회전목마 업그레이드 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickUpMerryButton()
-    {
-
-    }
-
-    // 구매 그룹 중 매표소 업그레이드 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickUpTicketButton()
-    {
-
-    }
-
-    // 테마 그룹 중 배경화면 변경 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickChangeBGButton()
-    {
-
-    }
-
-    // 테마 그룹 중 아이콘 변경 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickChangeIconButton()
-    {
-
-    }
-
-    // 테마 그룹 중 건물 변경 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickChangeFacButton()
-    {
-
     }
 
     // 섹션 그룹 중 건물 탭 버튼을 눌렀을 때 콜백함수
@@ -85,21 +40,42 @@ public class ShopMenuController : MonoBehaviour
         facilitiesCG.alpha = 1;
         facilitiesCG.interactable = true;
         facilitiesCG.blocksRaycasts = true;
-
-        themesCG.alpha = 0;
-        themesCG.interactable = false;
-        themesCG.blocksRaycasts = false;
     }
 
-    // 섹션 그룹 중 테마 탭 버튼을 눌렀을 때 콜백함수
-    public void OnClickThemesButton()
+    // 뒤로가기 버튼을 눌렀을 때 콜백함수
+    public void OnClickBackBtn()
     {
-        facilitiesCG.alpha = 0;
-        facilitiesCG.interactable = false;
-        facilitiesCG.blocksRaycasts = false;
-
-        themesCG.alpha = 1;
-        themesCG.interactable = true;
-        themesCG.blocksRaycasts = true;
+        SceneManager.LoadScene(mainSceneName);
     }
+
+    // 구매 그룹 중 회전목마 업그레이드 탭 버튼을 눌렀을 때 콜백함수
+    public void OnClickUpMerryBtn()
+    {
+
+    }
+
+    // 구매 그룹 중 팝콘기계 업그레이드 탭 버튼을 눌렀을 때 콜백함수
+    public void OnClickUpPopcornBtn()
+    {
+
+    }
+
+    // 구매 그룹 중 사탕가게 업그레이드 탭 버튼을 눌렀을 때 콜백함수
+    public void OnClickUpSweetBtn()
+    {
+
+    }
+
+    // 구매 그룹 중 타로점 업그레이드 탭 버튼을 눌렀을 때 콜백함수
+    public void OnClickUpTaroBtn()
+    {
+
+    }
+
+    // 구매 그룹 중 매표소 업그레이드 탭 버튼을 눌렀을 때 콜백함수
+    public void OnClickUpTicketBtn()
+    {
+
+    }
+
 }
