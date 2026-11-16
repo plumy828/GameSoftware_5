@@ -5,12 +5,20 @@ using UnityEngine;
 [Serializable]
 public class SaveData
 {
+    [System.Serializable]
+    public class MinigameRecord
+    {
+        public int gameId;
+        public int bestScore;
+    }
+    
     [SerializeField] private int saveVersion;
 
     [SerializeField] private string localProfileId;
     [SerializeField] private string playerName;
 
     [SerializeField] private int coins;
+    [SerializeField] private List<MinigameRecord> minigameRecords = new List<MinigameRecord>();
 
     [SerializeField] private string selectedCharacterId;
     [SerializeField] private string selectedBackgroundId;
@@ -30,7 +38,7 @@ public class SaveData
     public string PlayerName => playerName;
 
     public int Coins => coins;
-
+    
     public string SelectedCharacterId => selectedCharacterId;
     public string SelectedBackgroundId => selectedBackgroundId;
 
@@ -53,6 +61,7 @@ public class SaveData
             playerName = playerName,
 
             coins = 0,
+            minigameRecords = new List<MinigameRecord>(),
 
             selectedCharacterId = "default",
             selectedBackgroundId = "default",
@@ -81,6 +90,43 @@ public class SaveData
 
         coins -= amount;
         return true;
+    }
+    
+    public int GetBestScore(int gameId)
+    {
+        if (minigameRecords == null)
+            return 0;
+
+        foreach (MinigameRecord record in minigameRecords)
+        {
+            if (record.gameId == gameId)
+                return record.bestScore;
+        }
+
+        return 0;
+    }
+
+    public void UpdateBestScore(int gameId, int score)
+    {
+        if (minigameRecords == null)
+            minigameRecords = new List<MinigameRecord>();
+
+        foreach (MinigameRecord record in minigameRecords)
+        {
+            if (record.gameId == gameId)
+            {
+                record.bestScore = Mathf.Max(
+                    record.bestScore, score
+                );
+                return;
+            }
+        }
+
+        minigameRecords.Add(new MinigameRecord
+        {
+            gameId = gameId,
+            bestScore = score
+        });
     }
     
     // 건물 보유 여부

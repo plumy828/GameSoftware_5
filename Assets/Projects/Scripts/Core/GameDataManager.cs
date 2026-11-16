@@ -4,6 +4,10 @@ public class GameDataManager : MonoBehaviour
 {
     public static GameDataManager Instance { get; private set; }
     public SaveData CurrentData { get; private set; }
+#if UNITY_EDITOR
+    [Header("에디터 단독 씬 테스트")]
+    [SerializeField] private bool autoLoadSaveForDebug = false;
+#endif
 
     private void Awake()
     {
@@ -17,6 +21,15 @@ public class GameDataManager : MonoBehaviour
         // Scene이 변경되어도 유지
         DontDestroyOnLoad(gameObject);
         Debug.Log("GameDataManager 초기화");
+#if UNITY_EDITOR
+        if (autoLoadSaveForDebug && CurrentData == null)
+        {
+            if (LoadGame(out string error))
+                Debug.Log("[디버그] 저장 데이터를 불러왔습니다.");
+            else
+                Debug.LogError("저장 데이터 불러오기 실패: " + error);
+        }
+#endif
     }
     
     // 저장 데이터 유효성 검사

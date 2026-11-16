@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class CardGameFlowController : MonoBehaviour
@@ -17,7 +16,9 @@ public class CardGameFlowController : MonoBehaviour
     [SerializeField, Min(1)] private int finalStage = 3;
     [SerializeField, Min(1f)] private float gameDuration = 90f;
     [SerializeField, Min(0)] private int pointsPerPair = 100;
-    [SerializeField] private string mainMenuSceneName = "Main";
+
+    [Header("Game Result")]
+    [SerializeField] private MinigameResultController resultController;
 
     private readonly List<CardView> cards = new List<CardView>();
     private readonly Image[] heartImages = new Image[3];
@@ -25,13 +26,21 @@ public class CardGameFlowController : MonoBehaviour
     private TMP_Text scoreText;
     private TMP_Text stageText;
     private TMP_Text timerText;
-    private GameObject resultPanel;
     private float timeRemaining;
     private int stage;
     private int lives;
     private int score;
     private bool hasCrackedHeart;
     private bool isGameOver;
+
+    // 다른 스크립트에서도 게임 종료 점수를 받을 수 있도록 공개합니다.
+    public event Action<int> GameFinished;
+    public bool WasSuccessful { get; private set; }
+
+    public int GetFinalScore()
+    {
+        return score;
+    }
 
     private sealed class CardView
     {
@@ -146,6 +155,12 @@ public class CardGameFlowController : MonoBehaviour
             return false;
         }
 
+        if (resultController == null)
+        {
+            Debug.LogError("MinigameResultController is not assigned.", this);
+            return false;
+        }
+
         return true;
     }
 
@@ -194,10 +209,8 @@ public class CardGameFlowController : MonoBehaviour
 
     private void StartNewGame()
     {
-        if (resultPanel != null)
-            Destroy(resultPanel);
-
         isGameOver = false;
+        WasSuccessful = false;
         stage = 1;
         lives = heartImages.Length;
         score = 0;
@@ -369,86 +382,15 @@ public class CardGameFlowController : MonoBehaviour
             return;
 
         isGameOver = true;
+        WasSuccessful = success;
+
         foreach (CardView card in cards)
             card.Button.interactable = false;
+        
+        int finalScore = GetFinalScore();
 
-        ShowResultPanel(success);
-    }
+        resultController.ShowResult(finalScore);
 
-    private void ShowResultPanel(bool success)
-    {
-        resultPanel = new GameObject("GameResultPanel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
-        resultPanel.transform.SetParent(gameCanvas.transform, false);
-
-        RectTransform panelRect = resultPanel.GetComponent<RectTransform>();
-        panelRect.anchorMin = Vector2.zero;
-        panelRect.anchorMax = Vector2.one;
-        panelRect.offsetMin = Vector2.zero;
-        panelRect.offsetMax = Vector2.zero;
-
-        Image panelImage = resultPanel.GetComponent<Image>();
-        panelImage.color = new Color(0f, 0f, 0f, 0.78f);
-        panelImage.raycastTarget = true;
-
-        TMP_Text title = CreateResultText(
-            resultPanel.transform,
-            success ? "게임 성공!\n최종 점수 " + score : "게임 실패\n최종 점수 " + score,
-            new Vector2(0f, 100f),
-            new Vector2(900f, 220f),
-            48f);
-
-        CreateResultButton(resultPanel.transform, "다시하기", new Vector2(-175f, -100f), StartNewGame);
-        CreateResultButton(resultPanel.transform, "메인 메뉴", new Vector2(175f, -100f), ReturnToMainMenu);
-    }
-
-    private TMP_Text CreateResultText(Transform parent, string value, Vector2 position, Vector2 size, float fontSize)
-    {
-        GameObject textObject = new GameObject("ResultText", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
-        textObject.transform.SetParent(parent, false);
-
-        RectTransform rect = textObject.GetComponent<RectTransform>();
-        rect.anchorMin = new Vector2(0.5f, 0.5f);
-        rect.anchorMax = new Vector2(0.5f, 0.5f);
-        rect.anchoredPosition = position;
-        rect.sizeDelta = size;
-
-        TMP_Text text = textObject.GetComponent<TMP_Text>();
-        text.font = scoreText.font;
-        text.fontSize = fontSize;
-        text.alignment = TextAlignmentOptions.Center;
-        text.color = Color.white;
-        text.text = value;
-        return text;
-    }
-
-    private void CreateResultButton(Transform parent, string label, Vector2 position, Action onClick)
-    {
-        GameObject buttonObject = new GameObject(label, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Button));
-        buttonObject.transform.SetParent(parent, false);
-
-        RectTransform buttonRect = buttonObject.GetComponent<RectTransform>();
-        buttonRect.anchorMin = new Vector2(0.5f, 0.5f);
-        buttonRect.anchorMax = new Vector2(0.5f, 0.5f);
-        buttonRect.anchoredPosition = position;
-        buttonRect.sizeDelta = new Vector2(280f, 80f);
-
-        Image image = buttonObject.GetComponent<Image>();
-        image.color = new Color(0.35f, 0.16f, 0.55f, 1f);
-        Button button = buttonObject.GetComponent<Button>();
-        button.targetGraphic = image;
-        button.onClick.AddListener(() => onClick());
-
-        TMP_Text buttonText = CreateResultText(
-            buttonObject.transform,
-            label,
-            Vector2.zero,
-            buttonRect.sizeDelta,
-            30f);
-        buttonText.raycastTarget = false;
-    }
-
-    private void ReturnToMainMenu()
-    {
-        SceneManager.LoadScene(mainMenuSceneName);
+        GameFinished?.Invoke(finalScore);
     }
 }
