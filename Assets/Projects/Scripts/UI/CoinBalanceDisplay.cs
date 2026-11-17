@@ -1,3 +1,4 @@
+using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -24,7 +25,7 @@ public class CoinBalanceDisplay : MonoBehaviour
             : null;
 
         int coins = saveData != null ? saveData.Coins : 0;
-        string displayText = coins.ToString();
+        string displayText = coins.ToString("N0", CultureInfo.InvariantCulture);
 
         if (coinText.text != displayText)
             coinText.text = displayText;
