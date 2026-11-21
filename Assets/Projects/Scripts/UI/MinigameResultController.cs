@@ -57,14 +57,6 @@ public class MinigameResultController : MonoBehaviour
 
         resultPanel.SetActive(true);
     }
-
-    public void OnClickConfirm()
-    {
-        if (!resultProcessed)
-            return;
-
-        SceneManager.LoadScene("Main");
-    }
     
     public void OnClickOK()
     {
