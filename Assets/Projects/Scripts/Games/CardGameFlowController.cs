@@ -187,11 +187,20 @@ public class CardGameFlowController : MonoBehaviour
 
         rootImage.enabled = true;
         rootImage.raycastTarget = true;
-        rootImage.sprite = cardBackSprite;
+        rootImage.color = Color.clear;
         button.targetGraphic = rootImage;
         backImage.sprite = cardBackSprite;
         frontImage.raycastTarget = false;
         frontImage.preserveAspect = true;
+        frontImage.rectTransform.anchorMin = Vector2.zero;
+        frontImage.rectTransform.anchorMax = Vector2.one;
+        frontImage.rectTransform.offsetMin = Vector2.zero;
+        frontImage.rectTransform.offsetMax = Vector2.zero;
+        AspectRatioFitter aspectRatioFitter =
+            frontImage.GetComponent<AspectRatioFitter>() ??
+            frontImage.gameObject.AddComponent<AspectRatioFitter>();
+        aspectRatioFitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        aspectRatioFitter.aspectRatio = 1f;
         backImage.raycastTarget = false;
 
         int cardIndex = cards.Count;

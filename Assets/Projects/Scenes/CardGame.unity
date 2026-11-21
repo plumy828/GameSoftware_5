@@ -540,6 +540,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3354361706259819322, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4206075772789211265, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 6297715975334701406, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
       propertyPath: m_Name
       value: Card (6)
@@ -2274,6 +2282,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3354361706259819322, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4206075772789211265, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 6297715975334701406, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
       propertyPath: m_Name
       value: Card (7)
@@ -2781,6 +2797,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1892370355}
     m_Modifications:
+    - target: {fileID: 142365424622557627, guid: a04e32738a377b18787bb8e37d5ae507, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1525072152999277056, guid: a04e32738a377b18787bb8e37d5ae507, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 3204536293664624423, guid: a04e32738a377b18787bb8e37d5ae507, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2967,6 +2991,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6930837496519687837, guid: e70c7dd5eb123e00d8544aad4265a4af, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
+    - target: {fileID: 8429799970792740134, guid: e70c7dd5eb123e00d8544aad4265a4af, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2985,6 +3017,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1892370355}
     m_Modifications:
+    - target: {fileID: 379461714661035982, guid: 1d0bf184735831b04bffd792976332d6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
+    - target: {fileID: 1267750071815578741, guid: 1d0bf184735831b04bffd792976332d6, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4329920390976369385, guid: 1d0bf184735831b04bffd792976332d6, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3167,6 +3207,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3354361706259819322, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4206075772789211265, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 6297715975334701406, guid: b5f12067af7b200d3ab1c3d6fdcc9271, type: 3}
       propertyPath: m_Name
       value: Card
@@ -3269,6 +3317,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2588828736759821106, guid: da680154b22d2d2049561bd5a35de713, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3980816583446763657, guid: da680154b22d2d2049561bd5a35de713, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 6486788089452622166, guid: da680154b22d2d2049561bd5a35de713, type: 3}
       propertyPath: m_Name
       value: Card (4)
@@ -3371,6 +3427,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3244118856926343515, guid: 6aa2e3ec8d499e2aea1abe45b7d4eae2, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4167660874729642720, guid: 6aa2e3ec8d499e2aea1abe45b7d4eae2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7310060061572912884, guid: d3363fd008f58a1468ed4c6bc84c84ac, type: 3}
     - target: {fileID: 6119689900650869567, guid: 6aa2e3ec8d499e2aea1abe45b7d4eae2, type: 3}
       propertyPath: m_Name
       value: Card (5)
