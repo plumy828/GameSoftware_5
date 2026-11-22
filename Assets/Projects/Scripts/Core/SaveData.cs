@@ -5,7 +5,7 @@ using UnityEngine;
 [Serializable]
 public class SaveData
 {
-    [System.Serializable]
+    [Serializable]
     public class MinigameRecord
     {
         public int gameId;
@@ -18,7 +18,7 @@ public class SaveData
     [SerializeField] private string playerName;
 
     [SerializeField] private int coins;
-    [SerializeField] private List<MinigameRecord> minigameRecords = new List<MinigameRecord>();
+    [SerializeField] private List<MinigameRecord> minigameRecords;
 
     [SerializeField] private string selectedCharacterId;
     [SerializeField] private string selectedBackgroundId;
@@ -29,7 +29,8 @@ public class SaveData
     [SerializeField] private string createdAtUtc;
     [SerializeField] private string lastSavedAtUtc;
     
-    [SerializeField] private bool hasSeenStoryIntro = false;
+    [SerializeField] private bool hasSeenStoryIntro;
+    [SerializeField] private List<string> viewedMinigameStoryIds;
     
     // 외부에서 데이터를 읽을 수 있도록 공개
     public int SaveVersion => saveVersion;
@@ -49,6 +50,7 @@ public class SaveData
     public string LastSavedAtUtc => lastSavedAtUtc;
     
     public bool HasSeenStoryIntro => hasSeenStoryIntro;
+    public IReadOnlyList<string> ViewedMinigameStoryIds => viewedMinigameStoryIds;
 
     // 새로운 게임 데이터 생성
     public static SaveData CreateNew(string playerName)
@@ -70,7 +72,9 @@ public class SaveData
             ownedBackgroundIds = new List<string>(),
 
             createdAtUtc = DateTime.UtcNow.ToString("o"),
-            lastSavedAtUtc = DateTime.UtcNow.ToString("o")
+            lastSavedAtUtc = DateTime.UtcNow.ToString("o"),
+            
+            viewedMinigameStoryIds = new List<string>()
         };
     }
     
@@ -108,8 +112,7 @@ public class SaveData
 
     public void UpdateBestScore(int gameId, int score)
     {
-        if (minigameRecords == null)
-            minigameRecords = new List<MinigameRecord>();
+        minigameRecords ??= new List<MinigameRecord>();
 
         foreach (MinigameRecord record in minigameRecords)
         {
@@ -203,5 +206,23 @@ public class SaveData
     public void MarkStoryIntroSeen()
     {
         hasSeenStoryIntro = true;
+    }
+    
+    // 미니게임별 스토리 열람 완료 확인
+    public bool HasSeenMinigameStory(string gameId)
+    {
+        if (viewedMinigameStoryIds == null)
+            return false;
+
+        return viewedMinigameStoryIds.Contains(gameId);
+    }
+
+    // 미니게임별 스토리 열람 완료 처리
+    public void MarkMinigameStorySeen(string gameId)
+    {
+        viewedMinigameStoryIds ??= new List<string>();
+
+        if (!viewedMinigameStoryIds.Contains(gameId))
+            viewedMinigameStoryIds.Add(gameId);
     }
 }

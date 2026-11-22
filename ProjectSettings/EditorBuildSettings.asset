@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Projects/Scenes/CardGame.unity
     guid: 1bbc5f50ddab9383ebd584d6d084ae36
+  - enabled: 1
+    path: Assets/Projects/Scenes/RhythmGame.unity
+    guid: 40eb2332aa3411b818b50ecaf5beebfe
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

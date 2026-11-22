@@ -7,6 +7,9 @@ public class MinigameResultController : MonoBehaviour
     [Header("게임 정보")]
     [SerializeField] private int gameId = 1;
     [SerializeField] private int pointsPerGold = 10;
+    
+    [Header("설정 UI")]
+    [SerializeField] private GameObject settingsPanel;
 
     [Header("결과 UI")]
     [SerializeField] private GameObject resultPanel;
@@ -14,11 +17,59 @@ public class MinigameResultController : MonoBehaviour
     [SerializeField] private Text bestScoreText;
     [SerializeField] private Text goldText;
 
+    private static bool IsPaused { get; set; }
     private bool resultProcessed;
 
     private void Start()
     {
+        IsPaused = false;
         resultPanel.SetActive(false);
+        settingsPanel.SetActive(false);
+    }
+    
+    // 설정창 열기
+    public void OnClickSettings()
+    {
+        if (IsPaused || resultProcessed)
+            return;
+
+        settingsPanel.SetActive(true);
+
+        IsPaused = true;
+        Time.timeScale = 0f;
+        AudioListener.pause = true;
+    }
+
+    // 설정창 닫기
+    public void OnClickCloseSettings()
+    {
+        IsPaused = false;
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        settingsPanel.SetActive(false);
+    }
+    
+    // 메인화면 돌아가기
+    public void OnClickExit()
+    {
+        // 게임 시간 및 음악 복구
+        IsPaused = false;
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
+        // 결과 저장 없이 씬 이동
+        SceneManager.LoadScene("Main");
+    }
+    
+    private void OnDestroy()
+    {
+        if (IsPaused)
+        {
+            IsPaused = false;
+            Time.timeScale = 1f;
+            AudioListener.pause = false;
+        }
     }
 
     public void ShowResult(int finalScore)

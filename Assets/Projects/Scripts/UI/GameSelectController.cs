@@ -1,4 +1,4 @@
-
+    
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -8,6 +8,7 @@ public class GameSelectController : MonoBehaviour
     [System.Serializable]
     public class MinigameInfo
     {
+        public string gameId;
         public string sceneName;
         public string gameTitle;
 
@@ -25,6 +26,9 @@ public class GameSelectController : MonoBehaviour
     [SerializeField] private GameObject gameDescriptionPanel;
     [SerializeField] private Text gameTitleText;
     [SerializeField] private Text gameDescriptionText;
+    
+    [Header("게임별 스토리 창")]
+    [SerializeField] private GameObject[] storyPanels;
 
     [Header("미니게임 정보")]
     [SerializeField] private MinigameInfo[] minigames;
@@ -33,20 +37,15 @@ public class GameSelectController : MonoBehaviour
 
     private void Start()
     {
-        if (gameDescriptionPanel != null)
-            gameDescriptionPanel.SetActive(false);
+        gameSelectPanel.SetActive(false);
+        gameDescriptionPanel.SetActive(false);
 
-        if (gameSelectPanel != null)
-            gameSelectPanel.SetActive(false);
+        foreach (GameObject panel in storyPanels)
+            panel.SetActive(false);
     }
 
     public void OpenGameSelect()
     {
-        if (gameSelectPanel == null)
-        {
-            Debug.LogError("GameSelectPanel이 없습니다.");
-            return;
-        }
         mainUICanvasGroup.interactable = false;
         mainUICanvasGroup.blocksRaycasts = false;
 
@@ -60,30 +59,26 @@ public class GameSelectController : MonoBehaviour
     {
         gameDescriptionPanel.SetActive(false);
 
+        foreach (GameObject panel in storyPanels)
+            panel.SetActive(false);
+
         gameSelectPanel.SetActive(false);
 
         mainUICanvasGroup.interactable = true;
         mainUICanvasGroup.blocksRaycasts = true;
+
+        selectedGameIndex = -1;
     }    
     public void ShowGameDescription(int gameIndex)
     {
         if (gameIndex < 0 || gameIndex >= minigames.Length)
-        {
-            Debug.LogError("잘못된 게임 번호입니다.");
             return;
-        }
-
-        if (gameDescriptionPanel == null ||
-            gameTitleText == null ||
-            gameDescriptionText == null)
-        {
-            Debug.LogError("게임 설명 UI가 연결되지 않았습니다.");
-            return;
-        }
 
         selectedGameIndex = gameIndex;
 
-        gameTitleText.text = minigames[gameIndex].gameTitle;
+        gameTitleText.text =
+            minigames[gameIndex].gameTitle;
+
         gameDescriptionText.text =
             minigames[gameIndex].gameDescription;
 
@@ -96,17 +91,71 @@ public class GameSelectController : MonoBehaviour
             selectedGameIndex >= minigames.Length)
             return;
 
-        string sceneName =
-            minigames[selectedGameIndex].sceneName;
+        var manager = GameDataManager.Instance;
 
-        Debug.Log("미니게임 시작: " + sceneName);
+        if (manager == null || manager.CurrentData == null)
+        {
+            Debug.LogError("게임 데이터가 없습니다.");
+            return;
+        }
 
-        SceneManager.LoadScene(sceneName);
+        string gameId =
+            minigames[selectedGameIndex].gameId;
+
+        if (manager.CurrentData.HasSeenMinigameStory(gameId))
+        {
+            // 이미 본 스토리는 생략
+            LoadSelectedGame();
+        }
+        else
+        {
+            // 최초 플레이라면 스토리 표시
+            if (selectedGameIndex >= storyPanels.Length ||
+                storyPanels[selectedGameIndex] == null)
+                return;
+            
+            gameDescriptionPanel.SetActive(false);
+            storyPanels[selectedGameIndex].SetActive(true);
+        }
     }
 
     public void OnClickNo()
     {
         gameDescriptionPanel.SetActive(false);
         selectedGameIndex = -1;
+    }
+    
+    // 스토리 마지막 버튼에서 호출
+    public void OnClickStoryStart()
+    {
+        if (selectedGameIndex < 0 ||
+            selectedGameIndex >= minigames.Length)
+            return;
+
+        var manager = GameDataManager.Instance;
+
+        if (manager == null || manager.CurrentData == null)
+        {
+            Debug.LogError("게임 데이터가 없습니다.");
+            return;
+        }
+
+        string gameId =
+            minigames[selectedGameIndex].gameId;
+
+        if (!manager.CurrentData.HasSeenMinigameStory(gameId))
+        {
+            manager.CurrentData.MarkMinigameStorySeen(gameId);
+        }
+
+        LoadSelectedGame();
+    }
+    
+    private void LoadSelectedGame()
+    {
+        string sceneName =
+            minigames[selectedGameIndex].sceneName;
+
+        SceneManager.LoadScene(sceneName);
     }
 }
