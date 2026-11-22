@@ -1,0 +1,2667 @@
+fileFormatVersion: 2
+guid: 091a683f9b5a299a49a3ddfb91f14781
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3320330851306195024
+    second: StoryEffects_0
+  - first:
+      213: -4236866317553453758
+    second: StoryEffects_1
+  - first:
+      213: 5971918786175977065
+    second: StoryEffects_2
+  - first:
+      213: -4180348166145645925
+    second: StoryEffects_3
+  - first:
+      213: -953425379405249596
+    second: StoryEffects_4
+  - first:
+      213: 5334567570743865302
+    second: StoryEffects_5
+  - first:
+      213: -1294198744142096728
+    second: StoryEffects_6
+  - first:
+      213: 2486673485592481468
+    second: StoryEffects_7
+  - first:
+      213: -4171486183565380499
+    second: StoryEffects_8
+  - first:
+      213: 6884777767765270526
+    second: StoryEffects_9
+  - first:
+      213: -2872986641574810209
+    second: StoryEffects_10
+  - first:
+      213: 7883761616001920889
+    second: StoryEffects_11
+  - first:
+      213: 523744739798651408
+    second: StoryEffects_12
+  - first:
+      213: 4261044338624397566
+    second: StoryEffects_13
+  - first:
+      213: -6712913916902721262
+    second: StoryEffects_14
+  - first:
+      213: 7258948723773627959
+    second: StoryEffects_15
+  - first:
+      213: -6974874425257849368
+    second: StoryEffects_16
+  - first:
+      213: -2537749912675711550
+    second: StoryEffects_17
+  - first:
+      213: -8546959652341807010
+    second: StoryEffects_18
+  - first:
+      213: 1832232132144387152
+    second: StoryEffects_19
+  - first:
+      213: -6609155788801607122
+    second: StoryEffects_20
+  - first:
+      213: -6960922455504471313
+    second: StoryEffects_21
+  - first:
+      213: -9073827390655485083
+    second: StoryEffects_22
+  - first:
+      213: 3993638725818922722
+    second: StoryEffects_23
+  - first:
+      213: 1984792444216335223
+    second: StoryEffects_24
+  - first:
+      213: -5337368976284400076
+    second: StoryEffects_25
+  - first:
+      213: -7152186124451097714
+    second: StoryEffects_26
+  - first:
+      213: -2175152312022429642
+    second: StoryEffects_27
+  - first:
+      213: 4282671324768527759
+    second: StoryEffects_28
+  - first:
+      213: -6962444769876221781
+    second: StoryEffects_29
+  - first:
+      213: -8071798399440704797
+    second: StoryEffects_30
+  - first:
+      213: -5101338681803305956
+    second: StoryEffects_31
+  - first:
+      213: -3054609095802620352
+    second: StoryEffects_32
+  - first:
+      213: -1528500015478963482
+    second: StoryEffects_33
+  - first:
+      213: -5512425769831406278
+    second: StoryEffects_34
+  - first:
+      213: -1509863152303516363
+    second: StoryEffects_35
+  - first:
+      213: -192626086323816896
+    second: StoryEffects_36
+  - first:
+      213: -5282280139339486568
+    second: StoryEffects_37
+  - first:
+      213: -8598583152816760827
+    second: StoryEffects_38
+  - first:
+      213: -2189136021151207228
+    second: StoryEffects_39
+  - first:
+      213: -4730760135406228658
+    second: StoryEffects_40
+  - first:
+      213: 8576535829269643367
+    second: StoryEffects_41
+  - first:
+      213: 4556616732866291511
+    second: StoryEffects_42
+  - first:
+      213: 5262391264974057079
+    second: StoryEffects_43
+  - first:
+      213: 1431316274098628777
+    second: StoryEffects_44
+  - first:
+      213: 2868909064609798479
+    second: StoryEffects_45
+  - first:
+      213: 69719763937585840
+    second: StoryEffects_46
+  - first:
+      213: 5634063877426496431
+    second: StoryEffects_47
+  - first:
+      213: -5599701773815681464
+    second: StoryEffects_48
+  - first:
+      213: 7106037824355854127
+    second: StoryEffects_49
+  - first:
+      213: 509298854795945487
+    second: StoryEffects_50
+  - first:
+      213: 5690712157384155250
+    second: StoryEffects_51
+  - first:
+      213: -5169470204313882101
+    second: StoryEffects_52
+  - first:
+      213: 1666135581027305457
+    second: StoryEffects_53
+  - first:
+      213: 4034485411619394512
+    second: StoryEffects_54
+  - first:
+      213: -5669626658225077059
+    second: StoryEffects_55
+  - first:
+      213: -2575819895692059528
+    second: StoryEffects_56
+  - first:
+      213: -6410841747326592749
+    second: StoryEffects_57
+  - first:
+      213: 892987443125890984
+    second: StoryEffects_58
+  - first:
+      213: 8611295022669870180
+    second: StoryEffects_59
+  - first:
+      213: -4764253327134093888
+    second: StoryEffects_60
+  - first:
+      213: -674152183074807008
+    second: StoryEffects_61
+  - first:
+      213: 7801382679959439142
+    second: StoryEffects_62
+  - first:
+      213: -4923481027649066589
+    second: StoryEffects_63
+  - first:
+      213: 8572989231164835042
+    second: StoryEffects_64
+  - first:
+      213: -841163374090078772
+    second: StoryEffects_65
+  - first:
+      213: -302675230676256570
+    second: StoryEffects_66
+  - first:
+      213: 6753529515792064623
+    second: StoryEffects_67
+  - first:
+      213: 716054626679314874
+    second: StoryEffects_68
+  - first:
+      213: -1334685064704432087
+    second: StoryEffects_69
+  - first:
+      213: 5523373721068440951
+    second: StoryEffects_70
+  - first:
+      213: 2269470593214177071
+    second: StoryEffects_71
+  - first:
+      213: 3422580442851551368
+    second: StoryEffects_72
+  - first:
+      213: 2756486115961138274
+    second: StoryEffects_73
+  - first:
+      213: 1189482946701022415
+    second: StoryEffects_74
+  - first:
+      213: 3560032671107444358
+    second: StoryEffects_75
+  - first:
+      213: 7239181987996380468
+    second: StoryEffects_76
+  - first:
+      213: -5119177806414587126
+    second: StoryEffects_77
+  - first:
+      213: -5858440049747120866
+    second: StoryEffects_78
+  - first:
+      213: -7269130941472794791
+    second: StoryEffects_79
+  - first:
+      213: -5536286924133341309
+    second: StoryEffects_80
+  - first:
+      213: -3203334104992740056
+    second: StoryEffects_81
+  - first:
+      213: 4159586213820583534
+    second: StoryEffects_82
+  - first:
+      213: -6586864635964696083
+    second: StoryEffects_83
+  - first:
+      213: 5785758906618296969
+    second: StoryEffects_84
+  - first:
+      213: -4874482372683388091
+    second: StoryEffects_85
+  - first:
+      213: -2943779802290868662
+    second: StoryEffects_86
+  - first:
+      213: 5536852469015022496
+    second: StoryEffects_87
+  - first:
+      213: -3080783996725102145
+    second: StoryEffects_88
+  - first:
+      213: -1902907332102781612
+    second: StoryEffects_89
+  - first:
+      213: -5655534636167943532
+    second: StoryEffects_90
+  - first:
+      213: -3143442838485215620
+    second: StoryEffects_91
+  - first:
+      213: 1017729952329207881
+    second: StoryEffects_92
+  - first:
+      213: -513609683347443988
+    second: StoryEffects_93
+  - first:
+      213: -4184075080956471283
+    second: StoryEffects_94
+  - first:
+      213: 1930029605841712647
+    second: StoryEffects_95
+  - first:
+      213: 6773492182171708583
+    second: StoryEffects_96
+  - first:
+      213: 4494710535789790425
+    second: StoryEffects_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StoryEffects_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 903
+        width: 113
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05840e0415f241e20800000000000000
+      internalID: 3320330851306195024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 1528
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245b8653880a335c0800000000000000
+      internalID: -4236866317553453758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 907
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9664085de7480e250800000000000000
+      internalID: 5971918786175977065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_3
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 947
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92ee67cd7b6cf5c0800000000000000
+      internalID: -4180348166145645925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_4
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 947
+        width: 75
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c345bc3ba0c4c2f0800000000000000
+      internalID: -953425379405249596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_5
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 885
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfa18c11f0380a40800000000000000
+      internalID: 5334567570743865302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_6
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 837
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a657a269151a0ee0800000000000000
+      internalID: -1294198744142096728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_7
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 815
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe4f153c50728220800000000000000
+      internalID: 2486673485592481468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_8
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 838
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64b223ea67eb16c0800000000000000
+      internalID: -4171486183565380499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_9
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 821
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effd72517e4ab8f50800000000000000
+      internalID: 6884777767765270526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 708
+        width: 99
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9dad780fd91128d0800000000000000
+      internalID: -2872986641574810209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 823
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f67a77b6fb86d60800000000000000
+      internalID: 7883761616001920889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_12
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 817
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0129da0e017b44700800000000000000
+      internalID: 523744739798651408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 779
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef085efff35422b30800000000000000
+      internalID: 4261044338624397566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_14
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 799
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219bc3feb50f6d2a0800000000000000
+      internalID: -6712913916902721262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_15
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 799
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e5d4b9767fcb460800000000000000
+      internalID: 7258948723773627959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_16
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 801
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed8c892aa4443f90800000000000000
+      internalID: -6974874425257849368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_17
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 774
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c58f2666e918ccd0800000000000000
+      internalID: -2537749912675711550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_18
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 769
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58029cda79136980800000000000000
+      internalID: -8546959652341807010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 657
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054d586aa656d6910800000000000000
+      internalID: 1832232132144387152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_20
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 695
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a734fa3df8744a0800000000000000
+      internalID: -6609155788801607122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_21
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 705
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feabd9248e5d56f90800000000000000
+      internalID: -6960922455504471313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 613
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b25ca301a431280800000000000000
+      internalID: -9073827390655485083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_23
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 645
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e63ead03414c6730800000000000000
+      internalID: 3993638725818922722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_24
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 647
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bd46e46366b8b10800000000000000
+      internalID: 1984792444216335223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_25
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 673
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436c065d13bdde5b0800000000000000
+      internalID: -5337368976284400076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_26
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 629
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e835d9c1d945ebc90800000000000000
+      internalID: -7152186124451097714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_27
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 623
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63098852f7e40d1e0800000000000000
+      internalID: -2175152312022429642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 469
+        width: 73
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85649a11ea1f6b30800000000000000
+      internalID: 4282671324768527759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_29
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 583
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06043de5d606f90800000000000000
+      internalID: -6962444769876221781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 599
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea25c63f163bff80800000000000000
+      internalID: -8071798399440704797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_31
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 557
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c87283f776439b0800000000000000
+      internalID: -5101338681803305956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_32
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 507
+        width: 57
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046f10d1639db95d0800000000000000
+      internalID: -3054609095802620352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_33
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 601
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e28232955da9cae0800000000000000
+      internalID: -1528500015478963482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_34
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 557
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a356d7ae7fdef73b0800000000000000
+      internalID: -5512425769831406278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_35
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 551
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5355f7b6673eb0be0800000000000000
+      internalID: -1509863152303516363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 532
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046f1365897a35df0800000000000000
+      internalID: -192626086323816896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_37
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 523
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89aa192333291b6b0800000000000000
+      internalID: -5282280139339486568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_38
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 527
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508d2b40e22bba880800000000000000
+      internalID: -8598583152816760827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_39
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 518
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c035462360ae91e0800000000000000
+      internalID: -2189136021151207228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 43
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b6883b8b6f85eb0800000000000000
+      internalID: -4730760135406228658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_41
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 487
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760070375e9f50770800000000000000
+      internalID: 8576535829269643367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_42
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 500
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737a81cc6ca5c3f30800000000000000
+      internalID: 4556616732866291511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 421
+        width: 29
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ea5e169f4c70940800000000000000
+      internalID: 5262391264974057079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_44
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 485
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a862ee519e0dd310800000000000000
+      internalID: 1431316274098628777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_45
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 479
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4917f8189960d720800000000000000
+      internalID: 2868909064609798479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_46
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 454
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bae25381c1b7f000800000000000000
+      internalID: 69719763937585840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_47
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 454
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3cdd7fe37303e40800000000000000
+      internalID: 5634063877426496431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_48
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 463
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e679bb7ecd942b0800000000000000
+      internalID: -5599701773815681464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_49
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 423
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27683970c7bd9260800000000000000
+      internalID: 7106037824355854127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_50
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 438
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0620ac2c94611700800000000000000
+      internalID: 509298854795945487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_51
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 415
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27021e37e8879fe40800000000000000
+      internalID: 5690712157384155250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_52
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 405
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02b7eafc3a5248b0800000000000000
+      internalID: -5169470204313882101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_53
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 419
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f785cebb7d4f1710800000000000000
+      internalID: 1666135581027305457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_54
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 383
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3d1133b1f5df730800000000000000
+      internalID: 4034485411619394512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_55
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 417
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4c863e7907151b0800000000000000
+      internalID: -5669626658225077059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c14efb379d04cd0800000000000000
+      internalID: -2575819895692059528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_57
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 351
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3199a5b956d1807a0800000000000000
+      internalID: -6410841747326592749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_58
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 369
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af27682957846c00800000000000000
+      internalID: 892987443125890984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_59
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 341
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464b352d237718770800000000000000
+      internalID: 8611295022669870180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_60
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 369
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd033057d8f1edb0800000000000000
+      internalID: -4764253327134093888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_61
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 359
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023a54b492ee4a6f0800000000000000
+      internalID: -674152183074807008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_62
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 359
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6270ed3c634144c60800000000000000
+      internalID: 7801382679959439142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_63
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 343
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a92a9057184cabb0800000000000000
+      internalID: -4923481027649066589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_64
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 337
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e444dab84069f670800000000000000
+      internalID: 8572989231164835042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_65
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 339
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5ba413e569354f0800000000000000
+      internalID: -841163374090078772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_66
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 347
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c87b393b7eaccbf0800000000000000
+      internalID: -302675230676256570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 51
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60e6e8105b59bd50800000000000000
+      internalID: 6753529515792064623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_68
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 283
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9defe93efefe900800000000000000
+      internalID: 716054626679314874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_69
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 261
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928e54f410f3a7de0800000000000000
+      internalID: -1334685064704432087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_70
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 253
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d030e9227f6ac40800000000000000
+      internalID: 5523373721068440951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_71
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 254
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fd9b8fa77ce7f10800000000000000
+      internalID: 2269470593214177071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_72
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 323
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888ad5777c27f7f20800000000000000
+      internalID: 3422580442851551368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_73
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 295
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ce82a9481014620800000000000000
+      internalID: 2756486115961138274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_74
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 262
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4df781074e18010800000000000000
+      internalID: 1189482946701022415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_75
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 239
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee42e3ad6c76130800000000000000
+      internalID: 3560032671107444358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_76
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 321
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d2eeac9adb67460800000000000000
+      internalID: 7239181987996380468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 195
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b589a58e605f8b0800000000000000
+      internalID: -5119177806414587126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_78
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 185
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1da6e860d3a2bea0800000000000000
+      internalID: -5858440049747120866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_79
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 183
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95796b71cebde1b90800000000000000
+      internalID: -7269130941472794791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_80
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 233
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387646000682b23b0800000000000000
+      internalID: -5536286924133341309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_81
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d830f7a987b83d0800000000000000
+      internalID: -3203334104992740056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_82
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 193
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e436f7f91d9b930800000000000000
+      internalID: 4159586213820583534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_83
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 167
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9ddb52381c694a0800000000000000
+      internalID: -6586864635964696083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_84
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 159
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a390142152b4050800000000000000
+      internalID: 5785758906618296969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_85
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 123
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bad40bb1c5a5cb0800000000000000
+      internalID: -4874482372683388091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_86
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 105
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eab7bddd79527d0800000000000000
+      internalID: -2943779802290868662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_87
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 72
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab826d2cf9d6dc40800000000000000
+      internalID: 5536852469015022496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_88
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 55
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9fd75174bde35d0800000000000000
+      internalID: -3080783996725102145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_89
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 63
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455078d0dd38795e0800000000000000
+      internalID: -1902907332102781612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_90
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 55
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49aaa4476318381b0800000000000000
+      internalID: -5655534636167943532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_91
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 41
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76d750a46f3064d0800000000000000
+      internalID: -3143442838485215620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_92
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 53
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9409bdddff3bf1e00800000000000000
+      internalID: 1017729952329207881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_93
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 39
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceeefd6d6ba4fd8f0800000000000000
+      internalID: -513609683347443988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_94
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 35
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08960ec1ed2fe5c0800000000000000
+      internalID: -4184075080956471283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_95
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 22
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706be2663b7d8ca10800000000000000
+      internalID: 1930029605841712647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_96
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acea3f8047400e50800000000000000
+      internalID: 6773492182171708583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoryEffects_97
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 7
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4c4f51b6b606e30800000000000000
+      internalID: 4494710535789790425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StoryEffects_0: 3320330851306195024
+      StoryEffects_1: -4236866317553453758
+      StoryEffects_10: -2872986641574810209
+      StoryEffects_11: 7883761616001920889
+      StoryEffects_12: 523744739798651408
+      StoryEffects_13: 4261044338624397566
+      StoryEffects_14: -6712913916902721262
+      StoryEffects_15: 7258948723773627959
+      StoryEffects_16: -6974874425257849368
+      StoryEffects_17: -2537749912675711550
+      StoryEffects_18: -8546959652341807010
+      StoryEffects_19: 1832232132144387152
+      StoryEffects_2: 5971918786175977065
+      StoryEffects_20: -6609155788801607122
+      StoryEffects_21: -6960922455504471313
+      StoryEffects_22: -9073827390655485083
+      StoryEffects_23: 3993638725818922722
+      StoryEffects_24: 1984792444216335223
+      StoryEffects_25: -5337368976284400076
+      StoryEffects_26: -7152186124451097714
+      StoryEffects_27: -2175152312022429642
+      StoryEffects_28: 4282671324768527759
+      StoryEffects_29: -6962444769876221781
+      StoryEffects_3: -4180348166145645925
+      StoryEffects_30: -8071798399440704797
+      StoryEffects_31: -5101338681803305956
+      StoryEffects_32: -3054609095802620352
+      StoryEffects_33: -1528500015478963482
+      StoryEffects_34: -5512425769831406278
+      StoryEffects_35: -1509863152303516363
+      StoryEffects_36: -192626086323816896
+      StoryEffects_37: -5282280139339486568
+      StoryEffects_38: -8598583152816760827
+      StoryEffects_39: -2189136021151207228
+      StoryEffects_4: -953425379405249596
+      StoryEffects_40: -4730760135406228658
+      StoryEffects_41: 8576535829269643367
+      StoryEffects_42: 4556616732866291511
+      StoryEffects_43: 5262391264974057079
+      StoryEffects_44: 1431316274098628777
+      StoryEffects_45: 2868909064609798479
+      StoryEffects_46: 69719763937585840
+      StoryEffects_47: 5634063877426496431
+      StoryEffects_48: -5599701773815681464
+      StoryEffects_49: 7106037824355854127
+      StoryEffects_5: 5334567570743865302
+      StoryEffects_50: 509298854795945487
+      StoryEffects_51: 5690712157384155250
+      StoryEffects_52: -5169470204313882101
+      StoryEffects_53: 1666135581027305457
+      StoryEffects_54: 4034485411619394512
+      StoryEffects_55: -5669626658225077059
+      StoryEffects_56: -2575819895692059528
+      StoryEffects_57: -6410841747326592749
+      StoryEffects_58: 892987443125890984
+      StoryEffects_59: 8611295022669870180
+      StoryEffects_6: -1294198744142096728
+      StoryEffects_60: -4764253327134093888
+      StoryEffects_61: -674152183074807008
+      StoryEffects_62: 7801382679959439142
+      StoryEffects_63: -4923481027649066589
+      StoryEffects_64: 8572989231164835042
+      StoryEffects_65: -841163374090078772
+      StoryEffects_66: -302675230676256570
+      StoryEffects_67: 6753529515792064623
+      StoryEffects_68: 716054626679314874
+      StoryEffects_69: -1334685064704432087
+      StoryEffects_7: 2486673485592481468
+      StoryEffects_70: 5523373721068440951
+      StoryEffects_71: 2269470593214177071
+      StoryEffects_72: 3422580442851551368
+      StoryEffects_73: 2756486115961138274
+      StoryEffects_74: 1189482946701022415
+      StoryEffects_75: 3560032671107444358
+      StoryEffects_76: 7239181987996380468
+      StoryEffects_77: -5119177806414587126
+      StoryEffects_78: -5858440049747120866
+      StoryEffects_79: -7269130941472794791
+      StoryEffects_8: -4171486183565380499
+      StoryEffects_80: -5536286924133341309
+      StoryEffects_81: -3203334104992740056
+      StoryEffects_82: 4159586213820583534
+      StoryEffects_83: -6586864635964696083
+      StoryEffects_84: 5785758906618296969
+      StoryEffects_85: -4874482372683388091
+      StoryEffects_86: -2943779802290868662
+      StoryEffects_87: 5536852469015022496
+      StoryEffects_88: -3080783996725102145
+      StoryEffects_89: -1902907332102781612
+      StoryEffects_9: 6884777767765270526
+      StoryEffects_90: -5655534636167943532
+      StoryEffects_91: -3143442838485215620
+      StoryEffects_92: 1017729952329207881
+      StoryEffects_93: -513609683347443988
+      StoryEffects_94: -4184075080956471283
+      StoryEffects_95: 1930029605841712647
+      StoryEffects_96: 6773492182171708583
+      StoryEffects_97: 4494710535789790425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
