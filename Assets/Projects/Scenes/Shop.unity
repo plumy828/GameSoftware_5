@@ -227,7 +227,6 @@ RectTransform:
   m_Children:
   - {fileID: 1752495011}
   - {fileID: 337864642}
-  - {fileID: 734694964}
   - {fileID: 28299967}
   - {fileID: 1076944814}
   m_Father: {fileID: 1669507808}
@@ -281,10 +280,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 734694963}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpSweetBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -576,7 +575,6 @@ RectTransform:
   m_Children:
   - {fileID: 795400452}
   - {fileID: 2000776539}
-  - {fileID: 1948273961}
   - {fileID: 1279373393}
   - {fileID: 2128043915}
   m_Father: {fileID: 1669507808}
@@ -630,10 +628,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1948273960}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpTaroBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -788,7 +786,6 @@ RectTransform:
   m_Children:
   - {fileID: 125246713}
   - {fileID: 1910871082}
-  - {fileID: 1952522297}
   - {fileID: 1401336372}
   - {fileID: 1912215559}
   m_Father: {fileID: 1669507808}
@@ -842,10 +839,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1952522296}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpBalloonBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -967,50 +964,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 337864641}
   m_CullTransparentMesh: 1
---- !u!1 &338355602
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 338355604}
-  - component: {fileID: 338355603}
-  m_Layer: 0
-  m_Name: ShopController
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &338355603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 338355602}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 45d57131f3a25074b88fe9e1845397b9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopController
---- !u!4 &338355604
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 338355602}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &395398715
 GameObject:
   m_ObjectHideFlags: 0
@@ -1044,7 +997,6 @@ RectTransform:
   m_Children:
   - {fileID: 498558182}
   - {fileID: 145365883}
-  - {fileID: 876684271}
   - {fileID: 529242540}
   - {fileID: 1700305374}
   m_Father: {fileID: 1669507808}
@@ -1098,10 +1050,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 876684270}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpTicketBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -1676,54 +1628,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 663958663}
   m_CullTransparentMesh: 1
---- !u!1 &734694962
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 734694964}
-  - component: {fileID: 734694963}
-  m_Layer: 0
-  m_Name: SweetBuyScript
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &734694963
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 734694962}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: sweet
-  price: 0
-  purchaseButton: {fileID: 29204336}
-  statusText: {fileID: 0}
---- !u!4 &734694964
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 734694962}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1237.5093, y: 50.000347, z: 0}
-  m_LocalScale: {x: 105.01481, y: 105.01481, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 29204335}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &795400451
 GameObject:
   m_ObjectHideFlags: 0
@@ -1998,54 +1902,6 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!1 &876684269
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 876684271}
-  - component: {fileID: 876684270}
-  m_Layer: 0
-  m_Name: TicketBuyScript
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &876684270
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 876684269}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: ticket
-  price: 0
-  purchaseButton: {fileID: 395398717}
-  statusText: {fileID: 0}
---- !u!4 &876684271
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 876684269}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2737.5005, y: 50, z: 0}
-  m_LocalScale: {x: 105.01407, y: 105.01407, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 395398716}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1005907730
 GameObject:
   m_ObjectHideFlags: 0
@@ -2403,7 +2259,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1279373392}
   m_CullTransparentMesh: 1
---- !u!1 &1291865823
+--- !u!1 &1374699485
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2411,45 +2267,42 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1291865825}
-  - component: {fileID: 1291865824}
+  - component: {fileID: 1374699487}
+  - component: {fileID: 1374699486}
   m_Layer: 0
-  m_Name: MerryBuyScript
+  m_Name: BuildingController
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1291865824
+--- !u!114 &1374699486
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1291865823}
+  m_GameObject: {fileID: 1374699485}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
+  m_Script: {fileID: 11500000, guid: b62452134e3efcd44af812eaf441fd15, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: merry
-  price: 0
-  purchaseButton: {fileID: 2116453289}
-  statusText: {fileID: 0}
---- !u!4 &1291865825
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingController
+  buildings: []
+--- !u!4 &1374699487
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1291865823}
+  m_GameObject: {fileID: 1374699485}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 262.49942, y: 50, z: 0}
-  m_LocalScale: {x: 105.01407, y: 105.01407, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -9}
+  m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2116453288}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1381235357
 GameObject:
@@ -2828,7 +2681,6 @@ RectTransform:
   m_Children:
   - {fileID: 1778029927}
   - {fileID: 663958664}
-  - {fileID: 1806326946}
   - {fileID: 1742667667}
   - {fileID: 1638647174}
   m_Father: {fileID: 1669507808}
@@ -2882,10 +2734,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1806326945}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpPopcornBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -3042,12 +2894,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 186109525}
   - {fileID: 2116453288}
   - {fileID: 1542912883}
   - {fileID: 29204335}
   - {fileID: 157155400}
   - {fileID: 395398716}
-  - {fileID: 186109525}
   m_Father: {fileID: 1828856434}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -3627,54 +3479,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1778029926}
   m_CullTransparentMesh: 1
---- !u!1 &1806326944
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1806326946}
-  - component: {fileID: 1806326945}
-  m_Layer: 0
-  m_Name: PopcornBuyScript
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1806326945
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1806326944}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: popcorn
-  price: 0
-  purchaseButton: {fileID: 1542912884}
-  statusText: {fileID: 0}
---- !u!4 &1806326946
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1806326944}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -487.50397, y: 50.000347, z: 0}
-  m_LocalScale: {x: 105.01481, y: 105.01481, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1542912883}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1828856433
 GameObject:
   m_ObjectHideFlags: 0
@@ -3950,102 +3754,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1912215558}
   m_CullTransparentMesh: 1
---- !u!1 &1948273959
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1948273961}
-  - component: {fileID: 1948273960}
-  m_Layer: 0
-  m_Name: TaroBuyScript
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1948273960
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1948273959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: taro
-  price: 0
-  purchaseButton: {fileID: 157155401}
-  statusText: {fileID: 0}
---- !u!4 &1948273961
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1948273959}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1987.5006, y: 50, z: 0}
-  m_LocalScale: {x: 105.01407, y: 105.01407, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 157155400}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1952522295
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1952522297}
-  - component: {fileID: 1952522296}
-  m_Layer: 0
-  m_Name: BalloonBuyScript
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1952522296
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952522295}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ef302cfa4b02294780450b4aa9d2ce5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopBuildingPurchaseButton
-  buildingId: balloon
-  price: 0
-  purchaseButton: {fileID: 186109526}
-  statusText: {fileID: 0}
---- !u!4 &1952522297
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952522295}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3488.429, y: 50.01331, z: 0}
-  m_LocalScale: {x: 105.042015, y: 105.042015, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 186109525}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2000776538
 GameObject:
   m_ObjectHideFlags: 0
@@ -4424,6 +4132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2065014039}
   - component: {fileID: 2065014038}
+  - component: {fileID: 2065014040}
   m_Layer: 0
   m_Name: ShopMenuController
   m_TagString: Untagged
@@ -4443,14 +4152,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4d59c40f6f254c4081bee4532a25ff0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopMenuController
-  mainSceneName: Main
-  shopSceneName: Shop
-  startSceneName: Start
   buyablesCG: {fileID: 2050736033}
   sectionsCG: {fileID: 1109397022}
-  backBtn: {fileID: 1488422977}
   facilitiesCG: {fileID: 1669507809}
-  facilitiesBtn: {fileID: 402661948}
+  facilitiesBtn: {fileID: 402661950}
+  backBtn: {fileID: 1488422979}
+  upBalloonBtn: {fileID: 186109526}
+  upMerryBtn: {fileID: 2116453289}
+  upPopcornBtn: {fileID: 1542912884}
+  upSweetBtn: {fileID: 29204336}
+  upTaroBtn: {fileID: 157155401}
+  upTicketBtn: {fileID: 395398717}
 --- !u!4 &2065014039
 Transform:
   m_ObjectHideFlags: 0
@@ -4466,6 +4178,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2065014040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2065014037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b62452134e3efcd44af812eaf441fd15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingController
+  buildings: []
 --- !u!1 &2074312873
 GameObject:
   m_ObjectHideFlags: 0
@@ -4578,7 +4303,6 @@ RectTransform:
   m_Children:
   - {fileID: 1381235358}
   - {fileID: 160550580}
-  - {fileID: 1291865825}
   - {fileID: 609969156}
   - {fileID: 1075592733}
   m_Father: {fileID: 1669507808}
@@ -4632,10 +4356,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1291865824}
-        m_TargetAssemblyTypeName: ShopBuildingPurchaseButton, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
+      - m_Target: {fileID: 2065014038}
+        m_TargetAssemblyTypeName: ShopMenuController, Assembly-CSharp
+        m_MethodName: OnClickUpMerryBtn
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -4768,6 +4492,6 @@ SceneRoots:
   - {fileID: 795946783}
   - {fileID: 546018264}
   - {fileID: 2065014039}
-  - {fileID: 338355604}
+  - {fileID: 1374699487}
   - {fileID: 2003742332}
   - {fileID: 2074312876}
