@@ -101,7 +101,7 @@ public sealed class RhythmGameController : MonoBehaviour
         }
 
         if (scoreManager == null)
-            scoreManager = FindFirstObjectByType<RhythmScoreManager>();
+            scoreManager = FindAnyObjectByType<RhythmScoreManager>();
 
         if (scoreManager == null)
         {
