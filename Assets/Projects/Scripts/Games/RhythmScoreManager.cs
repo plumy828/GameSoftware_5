@@ -86,12 +86,12 @@ public class RhythmScoreManager : MonoBehaviour
     {
         scoreText.text = "점수: " + score.ToString("N0");
         comboText.text = 
-            "Combo: " + combo + " (x" + ScoreMultiplier.ToString("F1") + "!!)";
+            "Combo: " + combo + " (x" + ScoreMultiplier.ToString("F1") + ")";
         judgementText.text = judgement.ToString();
     }
 
-    public int GetFinalScore()
+    public float GetFinalScore()
     {
-        return score;
+        return ScoreMultiplier;
     }
 }

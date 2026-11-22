@@ -1266,6 +1266,7 @@ GameObject:
   - component: {fileID: 847482183}
   - component: {fileID: 847482182}
   - component: {fileID: 847482181}
+  - component: {fileID: 2088032197}
   m_Layer: 5
   m_Name: RhythmGame
   m_TagString: Untagged
@@ -3055,6 +3056,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RhythmScoreDebug
   scoreManager: {fileID: 2088032169}
+--- !u!114 &2088032197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847482180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fb35d1ee43a4551918526bf1c1a822c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RhythmGameController
+  notePrefab: {fileID: 6574728877108342576, guid: 5401f2e9a9463ff82a3594d5f2714229, type: 3}
+  scoreManager: {fileID: 2088032169}
+  noteSpeed: 360
+  perfectWindow: 0.12
+  goodWindow: 0.3
+  noteSize: {x: 120, y: 120}
+  characterReactionDuration: 0.2
+  characterReactionScale: 1.12
+  pattern: []
 --- !u!1 &2089130374
 GameObject:
   m_ObjectHideFlags: 0
