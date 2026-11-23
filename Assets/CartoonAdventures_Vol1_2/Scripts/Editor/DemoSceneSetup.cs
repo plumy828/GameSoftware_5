@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEditor;
 using UnityEngine.SceneManagement;
@@ -14,6 +15,7 @@ namespace DeerFunk.CartoonAdventures.Editor
         private const string TRACKDATA_FOLDER = "Assets/CartoonAdventures_Vol1_2/Demo/TrackData";
 
         [MenuItem("Tools/Deer Funk/Setup Demo Scene (Auto)")]
+        [Obsolete("Obsolete")]
         public static void SetupDemoScene()
         {
             // Check if track data assets exist

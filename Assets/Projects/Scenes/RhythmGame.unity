@@ -405,7 +405,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -0.00012207031, y: 419.99994}
+  m_AnchoredPosition: {x: -0.00024414062, y: 419.99994}
   m_SizeDelta: {x: -80, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &132372047
@@ -2054,7 +2054,7 @@ Transform:
   m_GameObject: {fileID: 1240113687}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 680.9421, y: 348.59027, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3452,7 +3452,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2088032168}
   - component: {fileID: 2088032169}
-  - component: {fileID: 2088032170}
   m_Layer: 0
   m_Name: RhythmScoreManager
   m_TagString: Untagged
@@ -3495,19 +3494,6 @@ MonoBehaviour:
   scoreText: {fileID: 1337623993}
   comboText: {fileID: 1200046953}
   judgementText: {fileID: 1730786548}
---- !u!114 &2088032170
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2088032167}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 649e54325cfd31849b2abe999c270e52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RhythmScoreDebug
-  scoreManager: {fileID: 2088032169}
 --- !u!114 &2088032197
 MonoBehaviour:
   m_ObjectHideFlags: 0
