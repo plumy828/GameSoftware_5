@@ -3511,7 +3511,7 @@ MonoBehaviour:
   noteSpeed: 360
   perfectWindow: 0.12
   goodWindow: 0.3
-  noteSize: {x: 120, y: 120}
+  noteSize: {x: 140, y: 140}
   characterReactionDuration: 0.2
   characterReactionScale: 1.12
   pattern: []

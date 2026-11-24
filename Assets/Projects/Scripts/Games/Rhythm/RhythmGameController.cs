@@ -39,7 +39,7 @@ public sealed class RhythmGameController : MonoBehaviour
     [SerializeField, Min(1f)] private float noteSpeed = 360f;
     [SerializeField, Min(0f)] private float perfectWindow = 0.12f;
     [SerializeField, Min(0f)] private float goodWindow = 0.3f;
-    [SerializeField] private Vector2 noteSize = new Vector2(120f, 120f);
+    [SerializeField] private Vector2 noteSize = new Vector2(140f, 140f);
     [SerializeField, Min(0.01f)] private float characterReactionDuration = 0.2f;
     [SerializeField, Min(1f)] private float characterReactionScale = 1.12f;
     [SerializeField] private NotePatternEntry[] pattern;
@@ -280,7 +280,6 @@ public sealed class RhythmGameController : MonoBehaviour
     private void SpawnNote(NotePatternEntry entry)
     {
         LaneRuntime lane = GetLane(entry.direction);
-        Image directionImage = directionImages[entry.direction];
         GameObject noteObject = Instantiate(notePrefab, lane.Root, false);
         noteObject.name = "RuntimeNote_" + entry.direction;
 
@@ -295,9 +294,7 @@ public sealed class RhythmGameController : MonoBehaviour
 
         noteTransform.sizeDelta = noteSize;
         noteTransform.localScale = Vector3.one;
-        noteTransform.localRotation = directionImage.rectTransform.localRotation;
-        noteImage.sprite = directionImage.sprite;
-        noteImage.color = directionImage.color;
+        noteTransform.localRotation = GetNoteRotation(entry.direction);
         noteImage.raycastTarget = false;
 
         RhythmNote note = noteObject.GetComponent<RhythmNote>();
@@ -318,6 +315,24 @@ public sealed class RhythmGameController : MonoBehaviour
 
         note.PassedDespawn += OnNotePassedDespawn;
         activeNotes.Add(note);
+    }
+
+    // Arrow 1은 아래쪽을 기본 방향으로 하므로 방향별 회전을 적용합니다.
+    private static Quaternion GetNoteRotation(RhythmDirection direction)
+    {
+        switch (direction)
+        {
+            case RhythmDirection.Down:
+                return Quaternion.Euler(0f, 0f, 0f);
+            case RhythmDirection.Right:
+                return Quaternion.Euler(0f, 0f, 90f);
+            case RhythmDirection.Up:
+                return Quaternion.Euler(0f, 0f, 180f);
+            case RhythmDirection.Left:
+                return Quaternion.Euler(0f, 0f, -90f);
+            default:
+                throw new ArgumentOutOfRangeException(nameof(direction), direction, null);
+        }
     }
 
     // 입력 방향에 맞는 레인에서 가장 판정선에 가까운 노트를 판정합니다.
