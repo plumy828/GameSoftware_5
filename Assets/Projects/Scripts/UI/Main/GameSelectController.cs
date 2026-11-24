@@ -8,7 +8,7 @@ public class GameSelectController : MonoBehaviour
     [System.Serializable]
     public class MinigameInfo
     {
-        public string gameId;
+        public int gameId;
         public string sceneName;
         public string gameTitle;
 
@@ -99,7 +99,7 @@ public class GameSelectController : MonoBehaviour
             return;
         }
 
-        string gameId =
+        int gameId =
             minigames[selectedGameIndex].gameId;
 
         if (manager.CurrentData.HasSeenMinigameStory(gameId))
@@ -140,7 +140,7 @@ public class GameSelectController : MonoBehaviour
             return;
         }
 
-        string gameId =
+        int gameId =
             minigames[selectedGameIndex].gameId;
 
         if (!manager.CurrentData.HasSeenMinigameStory(gameId))

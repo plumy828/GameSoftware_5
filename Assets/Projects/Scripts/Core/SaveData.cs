@@ -10,6 +10,8 @@ public class SaveData
     {
         public int gameId;
         public int bestScore;
+        public int bestCombo;
+        public int bestDistance;
     }
     
     [SerializeField] private int saveVersion;
@@ -30,7 +32,7 @@ public class SaveData
     [SerializeField] private string lastSavedAtUtc;
     
     [SerializeField] private bool hasSeenStoryIntro;
-    [SerializeField] private List<string> viewedMinigameStoryIds;
+    [SerializeField] private List<int> viewedMinigameStoryIds;
     
     // 외부에서 데이터를 읽을 수 있도록 공개
     public int SaveVersion => saveVersion;
@@ -50,7 +52,7 @@ public class SaveData
     public string LastSavedAtUtc => lastSavedAtUtc;
     
     public bool HasSeenStoryIntro => hasSeenStoryIntro;
-    public IReadOnlyList<string> ViewedMinigameStoryIds => viewedMinigameStoryIds;
+    public IReadOnlyList<int> ViewedMinigameStoryIds => viewedMinigameStoryIds;
 
     // 새로운 게임 데이터 생성
     public static SaveData CreateNew(string playerName)
@@ -74,7 +76,7 @@ public class SaveData
             createdAtUtc = DateTime.UtcNow.ToString("o"),
             lastSavedAtUtc = DateTime.UtcNow.ToString("o"),
             
-            viewedMinigameStoryIds = new List<string>()
+            viewedMinigameStoryIds = new List<int>()
         };
     }
     
@@ -96,6 +98,8 @@ public class SaveData
         return true;
     }
     
+    // 최고점수 가져오기
+    
     public int GetBestScore(int gameId)
     {
         if (minigameRecords == null)
@@ -109,6 +113,8 @@ public class SaveData
 
         return 0;
     }
+    
+    // 최고 점수 갱신하기
 
     public void UpdateBestScore(int gameId, int score)
     {
@@ -129,6 +135,46 @@ public class SaveData
         {
             gameId = gameId,
             bestScore = score
+        });
+    }
+    
+    // 최고 콤보 가져오기
+    public int GetBestCombo(int gameId)
+    {
+        if (minigameRecords == null)
+            return 0;
+
+        foreach (MinigameRecord record in minigameRecords)
+        {
+            if (record.gameId == gameId)
+                return record.bestCombo;
+        }
+
+        return 0;
+    }
+    
+    // 최고 콤보 갱신
+    public void UpdateBestCombo(int gameId, int combo)
+    {
+        if (minigameRecords == null)
+            minigameRecords = new List<MinigameRecord>();
+
+        foreach (MinigameRecord record in minigameRecords)
+        {
+            if (record.gameId == gameId)
+            {
+                record.bestCombo = Mathf.Max(
+                    record.bestCombo, combo
+                );
+                return;
+            }
+        }
+
+        minigameRecords.Add(new MinigameRecord
+        {
+            gameId = gameId,
+            bestScore = 0,
+            bestCombo = combo
         });
     }
     
@@ -209,7 +255,7 @@ public class SaveData
     }
     
     // 미니게임별 스토리 열람 완료 확인
-    public bool HasSeenMinigameStory(string gameId)
+    public bool HasSeenMinigameStory(int gameId)
     {
         if (viewedMinigameStoryIds == null)
             return false;
@@ -218,9 +264,9 @@ public class SaveData
     }
 
     // 미니게임별 스토리 열람 완료 처리
-    public void MarkMinigameStorySeen(string gameId)
+    public void MarkMinigameStorySeen(int gameId)
     {
-        viewedMinigameStoryIds ??= new List<string>();
+        viewedMinigameStoryIds ??= new List<int>();
 
         if (!viewedMinigameStoryIds.Contains(gameId))
             viewedMinigameStoryIds.Add(gameId);

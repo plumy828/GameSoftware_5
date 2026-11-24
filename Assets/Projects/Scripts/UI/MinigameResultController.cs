@@ -16,6 +16,10 @@ public class MinigameResultController : MonoBehaviour
     [SerializeField] private Text scoreText;
     [SerializeField] private Text bestScoreText;
     [SerializeField] private Text goldText;
+    
+    [Header("콤보 UI")]
+    [SerializeField] private GameObject comboGroup;
+    [SerializeField] private Text bestComboText;
 
     private static bool IsPaused { get; set; }
     private bool resultProcessed;
@@ -72,7 +76,7 @@ public class MinigameResultController : MonoBehaviour
         }
     }
 
-    public void ShowResult(int finalScore)
+    public void ShowResult(int finalScore, int maxCombo = -1)
     {
         if (resultProcessed)
             return;
@@ -95,6 +99,21 @@ public class MinigameResultController : MonoBehaviour
 
         data.UpdateBestScore(gameId, finalScore);
         data.AddCoins(earnedGold);
+        
+        // 리듬게임 전용 콤보 처리
+        if (gameId == 2)
+        {
+            int previousBestCombo = data.GetBestCombo(gameId);
+            bool isNewBestCombo = maxCombo > previousBestCombo;
+
+            comboGroup.SetActive(isNewBestCombo);
+
+            if (isNewBestCombo)
+            {
+                bestComboText.text = maxCombo.ToString("N0");
+                data.UpdateBestCombo(gameId, maxCombo);
+            }
+        }
 
         if (!manager.SaveGame(out string error))
         {
