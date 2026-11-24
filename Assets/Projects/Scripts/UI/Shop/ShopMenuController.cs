@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -16,14 +17,23 @@ public class ShopMenuController : MonoBehaviour
     [SerializeField] private Button facilitiesBtn;
     [SerializeField] private Button backBtn;
 
-    // 건물 구매 연동 필드
-    [Header("Facilities")]
+    // 건물 구매 버튼 연동 필드
+    [Header("Facilities Button")]
     [SerializeField] private Button upBalloonBtn;
     [SerializeField] private Button upMerryBtn;
     [SerializeField] private Button upPopcornBtn;
     [SerializeField] private Button upSweetBtn;
     [SerializeField] private Button upTaroBtn;
     [SerializeField] private Button upTicketBtn;
+
+    // 건물 구매 가격 연동 필드
+    [Header("Facilities Price")]
+    [SerializeField] private Text upBalloonPrice;
+    [SerializeField] private Text upMerryPrice;
+    [SerializeField] private Text upPopcornPrice;
+    [SerializeField] private Text upSweetPrice;
+    [SerializeField] private Text upTaroPrice;
+    [SerializeField] private Text upTicketPrice;
 
     // 추가 컨트롤러 연동
     private BuildingController buildingController;
@@ -85,42 +95,48 @@ public class ShopMenuController : MonoBehaviour
     // 구매 그룹 중 풍선가게 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpBalloonBtn()
     {
-        buildingController.SetBuildingOwned(balloonName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upBalloonPrice.text));
+        buildingController.SetBuildingOwned(balloonName, isBuyable);
         RefreshScene();
     }
 
     // 구매 그룹 중 회전목마 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpMerryBtn()
     {
-        buildingController.SetBuildingOwned(merryName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upMerryPrice.text));
+        buildingController.SetBuildingOwned(merryName, isBuyable);
         RefreshScene();
     }
 
     // 구매 그룹 중 팝콘기계 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpPopcornBtn()
     {
-        buildingController.SetBuildingOwned(popcornName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upPopcornPrice.text));
+        buildingController.SetBuildingOwned(popcornName, isBuyable);
         RefreshScene();
     }
 
     // 구매 그룹 중 사탕가게 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpSweetBtn()
     {
-        buildingController.SetBuildingOwned(sweetName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upSweetPrice.text));
+        buildingController.SetBuildingOwned(sweetName, isBuyable);
         RefreshScene();
     }
 
     // 구매 그룹 중 타로점 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpTaroBtn()
     {
-        buildingController.SetBuildingOwned(taroName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upTaroPrice.text));
+        buildingController.SetBuildingOwned(taroName, isBuyable);
         RefreshScene();
     }
 
     // 구매 그룹 중 매표소 업그레이드 탭 버튼을 눌렀을 때 콜백함수
     public void OnClickUpTicketBtn()
     {
-        buildingController.SetBuildingOwned(ticketName, true);
+        bool isBuyable = GameDataManager.Instance.CurrentData.TrySpendCoins(Convert.ToInt32(upTicketPrice.text));
+        buildingController.SetBuildingOwned(ticketName, isBuyable);
         RefreshScene();
     }
 }
