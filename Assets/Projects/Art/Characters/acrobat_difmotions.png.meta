@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 2b8855651095bd50287e773adfe8c1fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1363635902339092961
+    second: acrobat_difmotions_0
+  - first:
+      213: 7173546125878487396
+    second: acrobat_difmotions_1
+  - first:
+      213: 5967134006590378534
+    second: acrobat_difmotions_2
+  - first:
+      213: -886685515994000423
+    second: acrobat_difmotions_3
+  - first:
+      213: 4575904110447199749
+    second: acrobat_difmotions_4
+  - first:
+      213: 5381680829416978343
+    second: acrobat_difmotions_5
+  - first:
+      213: 1383526212964208770
+    second: acrobat_difmotions_6
+  - first:
+      213: -6894798140018599401
+    second: acrobat_difmotions_7
+  - first:
+      213: -932646283902533407
+    second: acrobat_difmotions_8
+  - first:
+      213: 7518224415584027588
+    second: acrobat_difmotions_9
+  - first:
+      213: 2410604451317278077
+    second: acrobat_difmotions_10
+  - first:
+      213: -7929140463823428818
+    second: acrobat_difmotions_11
+  - first:
+      213: -961763367636037029
+    second: acrobat_difmotions_12
+  - first:
+      213: -5340683107863297500
+    second: acrobat_difmotions_13
+  - first:
+      213: -4990110657645330985
+    second: acrobat_difmotions_14
+  - first:
+      213: 2552746283332490709
+    second: acrobat_difmotions_15
+  - first:
+      213: 7745520625492706916
+    second: acrobat_difmotions_16
+  - first:
+      213: -7924812247289848729
+    second: acrobat_difmotions_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: acrobat_difmotions_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1374
+        width: 275
+        height: 558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e114e9d0ab9ce210800000000000000
+      internalID: 1363635902339092961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1374
+        width: 276
+        height: 557
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469edd4c13e8d8360800000000000000
+      internalID: 7173546125878487396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_2
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1374
+        width: 274
+        height: 556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62219f583c48fc250800000000000000
+      internalID: 5967134006590378534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_3
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1374
+        width: 274
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d391b7983cd1b3f0800000000000000
+      internalID: -886685515994000423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_4
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1374
+        width: 272
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50684755b80e08f30800000000000000
+      internalID: 4575904110447199749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_5
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1374
+        width: 276
+        height: 556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7bde373329faa40800000000000000
+      internalID: 5381680829416978343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_6
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 732
+        width: 304
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2805c2da2c5433310800000000000000
+      internalID: 1383526212964208770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_7
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 724
+        width: 316
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ada223f91c050a0800000000000000
+      internalID: -6894798140018599401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_8
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 757
+        width: 307
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0c6ea65239e03f0800000000000000
+      internalID: -932646283902533407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_9
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 733
+        width: 309
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c30e80d549165860800000000000000
+      internalID: 7518224415584027588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_10
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 722
+        width: 300
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75edbef9ff247120800000000000000
+      internalID: 2410604451317278077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_11
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 757
+        width: 306
+        height: 515
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e0af22c806f190800000000000000
+      internalID: -7929140463823428818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 76
+        width: 326
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b521212105127a2f0800000000000000
+      internalID: -961763367636037029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_13
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 78
+        width: 300
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42201e1720512e5b0800000000000000
+      internalID: -5340683107863297500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_14
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 185
+        width: 284
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddb82dabc09fbab0800000000000000
+      internalID: -4990110657645330985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_15
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 240
+        width: 270
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d55bbb383d2d6320800000000000000
+      internalID: 2552746283332490709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_16
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 92
+        width: 317
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46644faa8fd9d7b60800000000000000
+      internalID: 7745520625492706916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acrobat_difmotions_17
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 76
+        width: 334
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c9f90af39650290800000000000000
+      internalID: -7924812247289848729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      acrobat_difmotions_0: 1363635902339092961
+      acrobat_difmotions_1: 7173546125878487396
+      acrobat_difmotions_10: 2410604451317278077
+      acrobat_difmotions_11: -7929140463823428818
+      acrobat_difmotions_12: -961763367636037029
+      acrobat_difmotions_13: -5340683107863297500
+      acrobat_difmotions_14: -4990110657645330985
+      acrobat_difmotions_15: 2552746283332490709
+      acrobat_difmotions_16: 7745520625492706916
+      acrobat_difmotions_17: -7924812247289848729
+      acrobat_difmotions_2: 5967134006590378534
+      acrobat_difmotions_3: -886685515994000423
+      acrobat_difmotions_4: 4575904110447199749
+      acrobat_difmotions_5: 5381680829416978343
+      acrobat_difmotions_6: 1383526212964208770
+      acrobat_difmotions_7: -6894798140018599401
+      acrobat_difmotions_8: -932646283902533407
+      acrobat_difmotions_9: 7518224415584027588
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
