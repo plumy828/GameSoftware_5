@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -7,7 +8,11 @@ public class MinigameResultController : MonoBehaviour
     [Header("게임 정보")]
     [SerializeField] private int gameId = 1;
     [SerializeField] private int pointsPerGold = 10;
-    
+
+    [Header("음악")]
+    [SerializeField] private AudioSource BackgroundMusic;
+    [SerializeField] private AudioSource ResultMusic;
+
     [Header("설정 UI")]
     [SerializeField] private GameObject settingsPanel;
 
@@ -16,7 +21,7 @@ public class MinigameResultController : MonoBehaviour
     [SerializeField] private Text scoreText;
     [SerializeField] private Text bestScoreText;
     [SerializeField] private Text goldText;
-    
+
     [Header("콤보 UI")]
     [SerializeField] private GameObject comboGroup;
     [SerializeField] private Text bestComboText;
@@ -30,7 +35,7 @@ public class MinigameResultController : MonoBehaviour
         resultPanel.SetActive(false);
         settingsPanel.SetActive(false);
     }
-    
+
     // 설정창 열기
     public void OnClickSettings()
     {
@@ -53,19 +58,21 @@ public class MinigameResultController : MonoBehaviour
 
         settingsPanel.SetActive(false);
     }
-    
+
     // 메인화면 돌아가기
     public void OnClickExit()
     {
-        // 게임 시간 및 음악 복구
         IsPaused = false;
         Time.timeScale = 1f;
         AudioListener.pause = false;
 
-        // 결과 저장 없이 씬 이동
+        // 결과 음악 정지
+        if (ResultMusic != null)
+            ResultMusic.Stop();
+
         SceneManager.LoadScene("Main");
     }
-    
+
     private void OnDestroy()
     {
         if (IsPaused)
@@ -99,7 +106,7 @@ public class MinigameResultController : MonoBehaviour
 
         data.UpdateBestScore(gameId, finalScore);
         data.AddCoins(earnedGold);
-        
+
         // 리듬게임 전용 콤보 처리
         if (gameId == 2)
         {
@@ -125,11 +132,24 @@ public class MinigameResultController : MonoBehaviour
 
         GoldRewardTransfer.SetReward(previousCoins, data.Coins);
 
+        // 게임 배경 음악 정지
+        if (BackgroundMusic != null)
+            BackgroundMusic.Stop();
+
+        // 결과 음악 재생
+        if (ResultMusic != null)
+            ResultMusic.Play();
+
+        // 결과 화면 표시
         resultPanel.SetActive(true);
     }
-    
+
     public void OnClickOK()
     {
+        // 결과 음악 정지
+        if (ResultMusic != null)
+            ResultMusic.Stop();
+
         SceneManager.LoadScene("Main");
     }
 }

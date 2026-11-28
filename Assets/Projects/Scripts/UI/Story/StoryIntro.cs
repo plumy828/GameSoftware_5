@@ -11,6 +11,8 @@ public class StoryIntro : MonoBehaviour
     [SerializeField] private Button nextButton;
     [SerializeField] private TMP_Text nextButtonText;
     [SerializeField] private Button skipButton;
+    [SerializeField] private AudioSource BackgroundMusic;
+    [SerializeField] private AudioSource CircusMusic;
 
     [Header("장면 순서에 맞는 이미지")]
     [SerializeField] private Sprite coldMorning;
@@ -20,9 +22,7 @@ public class StoryIntro : MonoBehaviour
     [SerializeField] private Sprite magicCircus;
 
     [Header("게임 조작 스크립트 — 선택 사항")]
-    [Tooltip(
-        "인트로가 진행되는 동안 비활성화할 이동 및 상호작용 스크립트를 넣어 주세요."
-    )]
+    [Tooltip("인트로가 진행되는 동안 비활성화할 이동 및 상호작용 스크립트를 넣어 주세요.")]
     [SerializeField] private MonoBehaviour[] gameplayScripts;
 
     private readonly string[] lines =
@@ -50,7 +50,7 @@ public class StoryIntro : MonoBehaviour
 
     private void Start()
     {
-        // 필수 UI 연결 여부를 확인합니다.
+        // 필수 UI 연결 여부 확인
         if (introRoot == null ||
             backgroundImage == null ||
             dialogueText == null ||
@@ -66,13 +66,19 @@ public class StoryIntro : MonoBehaviour
             enabled = false;
             return;
         }
-        
+
         // 이미 스토리를 읽었다면 인트로 생략
         if (GameDataManager.Instance != null &&
             GameDataManager.Instance.CurrentData != null)
         {
             if (GameDataManager.Instance.CurrentData.HasSeenStoryIntro)
             {
+                if (BackgroundMusic != null)
+                    BackgroundMusic.Stop();
+
+                if (CircusMusic != null)
+                    CircusMusic.Play();
+
                 introRoot.SetActive(false);
                 finished = true;
 
@@ -86,7 +92,7 @@ public class StoryIntro : MonoBehaviour
             return;
         }
 
-        // 이야기 순서대로 이미지를 저장합니다.
+        // 이야기 순서대로 이미지 저장
         pictures = new Sprite[]
         {
             coldMorning,
@@ -96,7 +102,7 @@ public class StoryIntro : MonoBehaviour
             magicCircus
         };
 
-        // 이미지가 모두 연결되어 있는지 확인합니다.
+        // 이미지 연결 여부 확인
         foreach (Sprite picture in pictures)
         {
             if (picture == null)
@@ -111,14 +117,14 @@ public class StoryIntro : MonoBehaviour
             }
         }
 
-        // 게임 스크립트의 기존 활성화 상태를 저장합니다.
+        // 게임 스크립트의 기존 활성화 상태 저장
         int count = gameplayScripts == null
             ? 0
             : gameplayScripts.Length;
 
         previousScriptStates = new bool[count];
 
-        // 인트로가 진행되는 동안 선택한 게임 스크립트를 비활성화합니다.
+        // 인트로 진행 중 게임 조작 비활성화
         for (int i = 0; i < count; i++)
         {
             MonoBehaviour script = gameplayScripts[i];
@@ -130,11 +136,11 @@ public class StoryIntro : MonoBehaviour
             script.enabled = false;
         }
 
-        // 버튼 클릭 이벤트를 연결합니다.
+        // 버튼 이벤트 연결
         nextButton.onClick.AddListener(NextLine);
         skipButton.onClick.AddListener(FinishIntro);
 
-        // 첫 번째 대사부터 인트로를 시작합니다.
+        // 첫 번째 대사부터 시작
         currentLine = 0;
         introRoot.SetActive(true);
         ShowLine();
@@ -142,11 +148,9 @@ public class StoryIntro : MonoBehaviour
 
     private void ShowLine()
     {
-        // 하나의 이미지에 두 개의 대사를 순서대로 표시합니다.
         backgroundImage.sprite = pictures[currentLine / 2];
         dialogueText.text = lines[currentLine];
 
-        // 마지막 대사에서는 버튼 문구를 변경합니다.
         nextButtonText.text =
             currentLine == lines.Length - 1
                 ? "start"
@@ -158,8 +162,6 @@ public class StoryIntro : MonoBehaviour
         if (finished)
             return;
 
-        // 다음 대사가 있으면 표시하고,
-        // 마지막 대사까지 읽었으면 인트로를 종료합니다.
         if (currentLine < lines.Length - 1)
         {
             currentLine++;
@@ -177,8 +179,8 @@ public class StoryIntro : MonoBehaviour
             return;
 
         finished = true;
-        
-        // 스토리 열람 완료 정보를 저장
+
+        // 스토리 열람 완료 정보 저장
         GameDataManager.Instance.CurrentData.MarkStoryIntroSeen();
 
         if (!GameDataManager.Instance.SaveGame(out string error))
@@ -186,7 +188,7 @@ public class StoryIntro : MonoBehaviour
             Debug.LogError("스토리 열람 정보 저장 실패: " + error);
         }
 
-        // 게임 스크립트를 인트로 시작 전 상태로 되돌립니다.
+        // 게임 스크립트를 인트로 시작 전 상태로 복구
         for (int i = 0; i < previousScriptStates.Length; i++)
         {
             MonoBehaviour script = gameplayScripts[i];
@@ -197,14 +199,27 @@ public class StoryIntro : MonoBehaviour
             }
         }
 
-        // 다른 씬으로 이동하지 않고 인트로 UI만 숨깁니다.
-        // 이미 열려 있는 메인 씬이 그대로 표시됩니다.
+        // 인트로 UI 숨기기
         introRoot.SetActive(false);
+
+        // 인트로 음악 종료
+        if (BackgroundMusic != null)
+        {
+            BackgroundMusic.Stop();
+        }
+
+        // 서커스 음악 시작
+        if (CircusMusic != null)
+        {
+            CircusMusic.Play();
+        }
+
+        Debug.Log("인트로 종료: 서커스 음악이 시작됩니다.");
     }
 
     private void OnDestroy()
     {
-        // 오브젝트가 제거될 때 버튼 이벤트 연결을 해제합니다.
+        // 버튼 이벤트 연결 해제
         if (nextButton != null)
             nextButton.onClick.RemoveListener(NextLine);
 

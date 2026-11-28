@@ -2,22 +2,27 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class StartMenuController : MonoBehaviour
 {
     [Header("UI")]
     [SerializeField] private Button loadGameButton;
     [SerializeField] private GameObject newGameConfirmPanel;
-    [SerializeField] private GameObject settingsPanel;  
+    [SerializeField] private GameObject settingsPanel;
 
     [Header("Scene")]
     [SerializeField] private string mainSceneName = "Main";
+
+    [Header("Loading Delay")]
+    [SerializeField] private float loadingDelay = 1.5f;
 
     private void Start()
     {
         // 저장 데이터 존재 여부 확인
         bool hasSave =
             GameDataManager.Instance.HasValidSave(out string error);
+
         // 저장 데이터가 없으면 Load 버튼 비활성화
         if (loadGameButton != null)
         {
@@ -28,11 +33,12 @@ public class StartMenuController : MonoBehaviour
         {
             newGameConfirmPanel.SetActive(false);
         }
+
         Debug.Log(hasSave
             ? "저장된 게임 데이터가 있습니다."
             : "새로운 게임을 시작할 수 있습니다.");
     }
-    
+
     // New Game 버튼
     public void OnClickNewGame()
     {
@@ -55,9 +61,10 @@ public class StartMenuController : MonoBehaviour
             Debug.LogError(error);
             return;
         }
-        SceneManager.LoadScene(mainSceneName);
+
+        StartCoroutine(LoadMainSceneWithDelay());
     }
-    
+
     // 기존 데이터 불러오기
     public void OnClickLoadGame()
     {
@@ -67,6 +74,15 @@ public class StartMenuController : MonoBehaviour
             loadGameButton.interactable = false;
             return;
         }
+
+        StartCoroutine(LoadMainSceneWithDelay());
+    }
+
+    // 1.5초 대기 후 Main 씬 로드
+    private IEnumerator LoadMainSceneWithDelay()
+    {
+        yield return new WaitForSeconds(loadingDelay);
+
         SceneManager.LoadScene(mainSceneName);
     }
 

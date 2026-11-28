@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class MagicEffectController : MonoBehaviour
@@ -9,12 +10,16 @@ public class MagicEffectController : MonoBehaviour
     [Header("Canvas")]
     public CanvasGroup magicCanvasGroup;
 
+    [Header("Magic Music")]
+    public AudioSource magicMelody;
+    public AudioSource BackgroundMusic;
+
     private bool HasStarted { get; set; }
-    
+
     void Awake()
     {
         HasStarted = false;
-        
+
         magicCanvasGroup.alpha = 0;
         magicCanvasGroup.blocksRaycasts = false;
 
@@ -26,9 +31,9 @@ public class MagicEffectController : MonoBehaviour
     {
         if (HasStarted)
             return;
-        
+
         HasStarted = true;
-       
+
         magicCanvasGroup.alpha = 1;
         magicCanvasGroup.blocksRaycasts = true;
 
@@ -37,5 +42,15 @@ public class MagicEffectController : MonoBehaviour
 
         magicTransitionAnimator.enabled = true;
         magicTransitionAnimator.Play("Storybackground", 0, 0f);
+
+        // 마법 멜로디 재생
+        if (BackgroundMusic != null)
+        {
+            BackgroundMusic.Stop();
+        }
+        if (magicMelody != null)
+        {
+            magicMelody.Play();
+        }
     }
 }
