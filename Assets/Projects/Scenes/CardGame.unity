@@ -498,7 +498,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c72e3ac113d3f5247ac88c7c54d8a5c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameDataManager
-  autoLoadSaveForDebug: 1
+  autoLoadSaveForDebug: 0
 --- !u!4 &394987620
 Transform:
   m_ObjectHideFlags: 0
@@ -1683,6 +1683,8 @@ MonoBehaviour:
   scoreText: {fileID: 1791050116}
   bestScoreText: {fileID: 1336380237}
   goldText: {fileID: 1421670566}
+  comboGroup: {fileID: 0}
+  bestComboText: {fileID: 0}
 --- !u!4 &1657431212
 Transform:
   m_ObjectHideFlags: 0
