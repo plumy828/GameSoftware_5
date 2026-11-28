@@ -4997,16 +4997,16 @@ MonoBehaviour:
   - {fileID: 2046095414}
   - {fileID: 720092954}
   minigames:
-  - gameId: 0
+  - gameId: 1
     sceneName: CardGame
     gameTitle: "\uB9C8\uC220\uC0AC \u2014 \uCE74\uB4DC \uC9DD \uB9DE\uCD94\uAE30"
     gameDescription: "\uB9C8\uBC95 \uCE74\uB4DC\uB97C \uB4A4\uC9D1\uC5B4\n\uAC19\uC740 \uADF8\uB9BC\uC758 \uC9DD\uC744\n\uBAA8\uB450 \uCC3E\uC544\uBCF4\uC138\uC694!"
-  - gameId: 0
+  - gameId: 2
     sceneName: RhythmGame
     gameTitle: "\uBC40 \uC870\uB828\uC0AC \u2014 \uB9AC\uB4EC \uB530\uB77C\uAC00\uAE30"
     gameDescription: "\uD654\uBA74\uC5D0 \uB098\uD0C0\uB098\uB294\n\uBE5B\uB098\uB294 \uD654\uC0B4\uD45C\uB97C \uBCF4\uACE0\n\uC54C\uB9DE\uC740 \uBC29\uD5A5\uD0A4\uB97C \uB20C\uB7EC\uBCF4\uC138\uC694!"
-  - gameId: 0
-    sceneName: 
+  - gameId: 3
+    sceneName: RunningGame
     gameTitle: "\uACE1\uC608\uC0AC \u2014 \uC11C\uCEE4\uC2A4 \uB3C4\uC804"
     gameDescription: "\uB2E4\uC591\uD55C \uC11C\uCEE4\uC2A4 \uC7A5\uC560\uBB3C\uC744\n\uB6F0\uC5B4\uB118\uACE0 \uD53C\uD558\uBA70\n\uACB0\uC2B9\uC120\uAE4C\uC9C0 \uB3C4\uB2EC\uD558\uC138\uC694!"
 --- !u!1 &1285715728
