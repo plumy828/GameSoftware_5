@@ -2047,7 +2047,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 100
+  m_Text: '150
+
+'
 --- !u!222 &1075592735
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2126,7 +2128,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 100
+  m_Text: 280
 --- !u!222 &1076944816
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2854,7 +2856,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 100
+  m_Text: 200
 --- !u!222 &1638647176
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3029,7 +3031,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 100
+  m_Text: 480
 --- !u!222 &1700305376
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4611,7 +4613,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 100
+  m_Text: 350
 --- !u!222 &2128043917
 CanvasRenderer:
   m_ObjectHideFlags: 0
