@@ -8,12 +8,24 @@ using UnityEngine.UI;
 
 public sealed class RhythmGameController : MonoBehaviour
 {
-    [Serializable]
-    private sealed class NotePatternEntry
+    [SerializeField] private RhythmGameManager gameManager;
+    
+    [Header("랜덤 노트 생성")]
+    [SerializeField, Min(0.1f)]
+    private float spawnInterval = 0.8f;
+    
+    [SerializeField, Min(0f)]
+    private float endBufferTime = 2f;
+
+    private float nextSpawnTime = 0f;
+    
+    private readonly RhythmDirection[] directions =
     {
-        public float spawnTime;
-        public RhythmDirection direction;
-    }
+        RhythmDirection.Up,
+        RhythmDirection.Down,
+        RhythmDirection.Left,
+        RhythmDirection.Right
+    };
 
     private sealed class LaneRuntime
     {
@@ -42,7 +54,6 @@ public sealed class RhythmGameController : MonoBehaviour
     [SerializeField] private Vector2 noteSize = new Vector2(140f, 140f);
     [SerializeField, Min(0.01f)] private float characterReactionDuration = 0.2f;
     [SerializeField, Min(1f)] private float characterReactionScale = 1.12f;
-    [SerializeField] private NotePatternEntry[] pattern;
 
     private readonly Dictionary<RhythmDirection, Image> directionImages =
         new Dictionary<RhythmDirection, Image>();
@@ -51,8 +62,6 @@ public sealed class RhythmGameController : MonoBehaviour
 
     private LaneRuntime verticalLane;
     private LaneRuntime horizontalLane;
-    private int nextPatternIndex;
-    private float elapsedTime;
 
     public event Action<RhythmDirection, NoteJudgement> JudgmentResolved;
 
@@ -66,8 +75,14 @@ public sealed class RhythmGameController : MonoBehaviour
     // 패턴 시각에 맞춰 노트를 생성하고 PC 방향키 입력을 처리합니다.
     private void Update()
     {
-        elapsedTime += Time.deltaTime;
+        if (!gameManager.IsGameRunning)
+            return;
+
         ReadKeyboardInput();
+
+        if (!gameManager.IsGameRunning)
+            return;
+
         SpawnScheduledNotes();
     }
 
@@ -121,12 +136,6 @@ public sealed class RhythmGameController : MonoBehaviour
             if (!TryBindDirectionButton(controllerArrows, direction))
                 return false;
         }
-
-        if (pattern == null || pattern.Length == 0)
-            pattern = CreateDefaultPattern();
-
-        if (!ValidatePattern())
-            return false;
 
         HideSampleNotes(verticalLane.Root);
         HideSampleNotes(horizontalLane.Root);
@@ -195,28 +204,6 @@ public sealed class RhythmGameController : MonoBehaviour
         return true;
     }
 
-    // 패턴의 생성 시각이 유효하고 오름차순인지 검사합니다.
-    private bool ValidatePattern()
-    {
-        float previousSpawnTime = -1f;
-        for (int index = 0; index < pattern.Length; index++)
-        {
-            NotePatternEntry entry = pattern[index];
-            if (entry == null || entry.spawnTime < 0f ||
-                float.IsNaN(entry.spawnTime) || float.IsInfinity(entry.spawnTime) ||
-                entry.spawnTime < previousSpawnTime ||
-                !Enum.IsDefined(typeof(RhythmDirection), entry.direction))
-            {
-                Debug.LogError("RhythmGameController pattern entries must have valid, ascending spawn times and directions.", this);
-                return false;
-            }
-
-            previousSpawnTime = entry.spawnTime;
-        }
-
-        return true;
-    }
-
     // 씬에 배치된 미리보기 노트가 생성 노트와 겹치지 않게 숨깁니다.
     private static void HideSampleNotes(Transform laneRoot)
     {
@@ -226,26 +213,6 @@ public sealed class RhythmGameController : MonoBehaviour
             if (child.name.StartsWith("RhytmArrow", StringComparison.Ordinal))
                 child.gameObject.SetActive(false);
         }
-    }
-
-    // 편집기에서 패턴을 지정하지 않은 경우 사용할 테스트용 패턴을 만듭니다.
-    private static NotePatternEntry[] CreateDefaultPattern()
-    {
-        return new[]
-        {
-            new NotePatternEntry { spawnTime = 0f, direction = RhythmDirection.Down },
-            new NotePatternEntry { spawnTime = 0.8f, direction = RhythmDirection.Right },
-            new NotePatternEntry { spawnTime = 1.6f, direction = RhythmDirection.Up },
-            new NotePatternEntry { spawnTime = 2.4f, direction = RhythmDirection.Left },
-            new NotePatternEntry { spawnTime = 3.2f, direction = RhythmDirection.Down },
-            new NotePatternEntry { spawnTime = 4f, direction = RhythmDirection.Left },
-            new NotePatternEntry { spawnTime = 4.8f, direction = RhythmDirection.Up },
-            new NotePatternEntry { spawnTime = 5.6f, direction = RhythmDirection.Right },
-            new NotePatternEntry { spawnTime = 6.4f, direction = RhythmDirection.Down },
-            new NotePatternEntry { spawnTime = 7.2f, direction = RhythmDirection.Left },
-            new NotePatternEntry { spawnTime = 8f, direction = RhythmDirection.Up },
-            new NotePatternEntry { spawnTime = 8.8f, direction = RhythmDirection.Right }
-        };
     }
 
     // 키보드 방향키 입력을 모바일 버튼과 같은 판정 흐름으로 전달합니다.
@@ -268,41 +235,55 @@ public sealed class RhythmGameController : MonoBehaviour
     // 생성 시각이 지난 패턴 항목을 현재 프레임에 생성합니다.
     private void SpawnScheduledNotes()
     {
-        while (nextPatternIndex < pattern.Length &&
-               elapsedTime >= pattern[nextPatternIndex].spawnTime)
-        {
-            SpawnNote(pattern[nextPatternIndex]);
-            nextPatternIndex++;
-        }
+        if (gameManager.RemainingTime <= endBufferTime)
+            return;
+
+        float songTime = gameManager.SongTime;
+
+        if (songTime < nextSpawnTime)
+            return;
+
+        RhythmDirection direction = directions[
+            UnityEngine.Random.Range(0, directions.Length)
+        ];
+
+        SpawnNote(direction);
+
+        nextSpawnTime = songTime + spawnInterval;
     }
 
     // 방향에 맞는 레인에서 노트를 생성하고 이동 정보를 초기화합니다.
-    private void SpawnNote(NotePatternEntry entry)
+    private void SpawnNote(RhythmDirection direction)
     {
-        LaneRuntime lane = GetLane(entry.direction);
-        GameObject noteObject = Instantiate(notePrefab, lane.Root, false);
-        noteObject.name = "RuntimeNote_" + entry.direction;
+        LaneRuntime lane = GetLane(direction);
 
-        RectTransform noteTransform = noteObject.GetComponent<RectTransform>();
-        Image noteImage = noteObject.GetComponent<Image>();
-        if (noteTransform == null || noteImage == null)
-        {
-            Debug.LogError("The rhythm note prefab requires a RectTransform and Image.", noteObject);
-            Destroy(noteObject);
-            return;
-        }
+        GameObject noteObject = Instantiate(
+            notePrefab, lane.Root, false
+        );
+
+        noteObject.name = "RuntimeNote_" + direction;
+
+        RectTransform noteTransform =
+            noteObject.GetComponent<RectTransform>();
+
+        Image noteImage =
+            noteObject.GetComponent<Image>();
 
         noteTransform.sizeDelta = noteSize;
         noteTransform.localScale = Vector3.one;
-        noteTransform.localRotation = GetNoteRotation(entry.direction);
+        noteTransform.localRotation =
+            GetNoteRotation(direction);
+
         noteImage.raycastTarget = false;
 
-        RhythmNote note = noteObject.GetComponent<RhythmNote>();
+        RhythmNote note =
+            noteObject.GetComponent<RhythmNote>();
+
         if (note == null)
             note = noteObject.AddComponent<RhythmNote>();
 
         if (!note.Initialize(
-                entry.direction,
+                direction,
                 lane.Root,
                 lane.SpawnPoint,
                 lane.HitPoint,
@@ -314,6 +295,7 @@ public sealed class RhythmGameController : MonoBehaviour
         }
 
         note.PassedDespawn += OnNotePassedDespawn;
+
         activeNotes.Add(note);
     }
 
@@ -458,5 +440,22 @@ public sealed class RhythmGameController : MonoBehaviour
         lane.CharacterImage.transform.localScale = lane.CharacterBaseScale;
         lane.CharacterImage.color = lane.CharacterBaseColor;
         lane.CharacterReaction = null;
+    }
+    
+    // 게임 종료시 노트 삭제 및 상호작용 제거
+    public void StopGame()
+    {
+        foreach (RhythmNote note in activeNotes)
+        {
+            if (note == null)
+                continue;
+
+            note.PassedDespawn -= OnNotePassedDespawn;
+
+            note.gameObject.SetActive(false);
+            Destroy(note.gameObject);
+        }
+
+        activeNotes.Clear();
     }
 }
