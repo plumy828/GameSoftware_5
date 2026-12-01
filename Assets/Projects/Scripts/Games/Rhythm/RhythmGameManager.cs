@@ -18,7 +18,6 @@ public class RhythmGameManager : MonoBehaviour
     
 
     private int lives;
-    private int score;
     private double songStartDspTime;
     private float finalSongTime;
 
@@ -29,7 +28,13 @@ public class RhythmGameManager : MonoBehaviour
     
     public int GetFinalScore()
     {
-        return score;
+        if (scoreManager == null)
+        {
+            Debug.LogError("RhythmGameManager requires a RhythmScoreManager.", this);
+            return 0;
+        }
+
+        return scoreManager.Score;
     }
 
     public float SongLength => audioSource.clip.length;
@@ -87,7 +92,6 @@ public class RhythmGameManager : MonoBehaviour
     private void StartGame()
     {
         lives = heartImages.Length;
-        score = 0;
         UpdateHearts();
 
         timerSlider.minValue = 0f;
