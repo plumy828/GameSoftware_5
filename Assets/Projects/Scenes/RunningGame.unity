@@ -1086,6 +1086,7 @@ GameObject:
   m_Component:
   - component: {fileID: 799183857}
   - component: {fileID: 799183856}
+  - component: {fileID: 799183858}
   m_Layer: 0
   m_Name: RunnerMapManager
   m_TagString: Untagged
@@ -1119,6 +1120,28 @@ MonoBehaviour:
   maxPlatformHeight: 1.6
   spikeOffset: 3
   obstacleUIContainer: {fileID: 4421826}
+--- !u!114 &799183858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799183855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e7a48d5cf1d4fe68f9e0c2ca3c7a801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RunningGameManager
+  mapManager: {fileID: 799183856}
+  runningController: {fileID: 2012345678}
+  resultController: {fileID: 680379277}
+  pointsPerSecond: 10
+  scoreText: {fileID: 1261165841}
+  resultDelay: 0.75
+  heartImages:
+  - {fileID: 247806414}
+  - {fileID: 1177186075}
+  - {fileID: 1115373009}
 --- !u!4 &799183857
 Transform:
   m_ObjectHideFlags: 0
@@ -2537,6 +2560,18 @@ PrefabInstance:
     - target: {fileID: 1299446926680766022, guid: 99166ce0dc3abeb45b4de1bcbcdaa577, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530063885897694499, guid: 99166ce0dc3abeb45b4de1bcbcdaa577, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 680379277}
+    - target: {fileID: 4530063885897694499, guid: 99166ce0dc3abeb45b4de1bcbcdaa577, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnClickOK
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530063885897694499, guid: 99166ce0dc3abeb45b4de1bcbcdaa577, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MinigameResultController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2549742333026991674, guid: 99166ce0dc3abeb45b4de1bcbcdaa577, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target

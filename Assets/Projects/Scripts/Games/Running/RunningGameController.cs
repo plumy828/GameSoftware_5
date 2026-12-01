@@ -43,6 +43,8 @@ public sealed class RunningGameController : MonoBehaviour
 
     public event Action OnPlayerHit;
 
+    private bool isGameStopped;
+
     public bool IsGrounded =>
         playerRigidbody != null &&
         playerRigidbody.linearVelocity.y <= 0.05f &&
@@ -138,12 +140,21 @@ public sealed class RunningGameController : MonoBehaviour
 
     private void Update()
     {
+        if (isGameStopped)
+            return;
+
         ReadJumpInput();
         UpdateAnimator();
     }
 
     private void FixedUpdate()
     {
+        if (isGameStopped)
+        {
+            playerRigidbody.linearVelocity = Vector2.zero;
+            return;
+        }
+
         Vector2 velocity = playerRigidbody.linearVelocity;
         velocity.x = 0f;
 
@@ -213,6 +224,13 @@ public sealed class RunningGameController : MonoBehaviour
     {
         jumpRequested = true;
         jumpRequestExpiresAt = Time.time + 0.15f;
+    }
+
+    public void StopGame()
+    {
+        isGameStopped = true;
+        jumpRequested = false;
+        playerRigidbody.linearVelocity = Vector2.zero;
     }
 
     // 모바일 화면 터치와 PC 키보드 입력을 점프 요청으로 변환합니다.

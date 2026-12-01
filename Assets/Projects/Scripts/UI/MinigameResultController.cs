@@ -1,4 +1,5 @@
 
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -34,6 +35,27 @@ public class MinigameResultController : MonoBehaviour
         IsPaused = false;
         resultPanel.SetActive(false);
         settingsPanel.SetActive(false);
+        BindOkButton();
+    }
+
+    private void BindOkButton()
+    {
+        if (resultPanel == null)
+            return;
+
+        Button okButton = resultPanel
+            .GetComponentsInChildren<Button>(true)
+            .FirstOrDefault(button =>
+                button.name == "Button_OK");
+
+        if (okButton == null)
+        {
+            Debug.LogError("결과창에서 Button_OK를 찾지 못했습니다.", this);
+            return;
+        }
+
+        okButton.onClick.RemoveListener(OnClickOK);
+        okButton.onClick.AddListener(OnClickOK);
     }
 
     // 설정창 열기
@@ -89,6 +111,25 @@ public class MinigameResultController : MonoBehaviour
             return;
 
         var manager = GameDataManager.Instance;
+        if (manager == null)
+        {
+            manager = FindAnyObjectByType<GameDataManager>();
+            if (manager == null)
+            {
+                manager = new GameObject("GameDataManager")
+                    .AddComponent<GameDataManager>();
+            }
+        }
+
+        if (manager.CurrentData == null)
+        {
+            if (!manager.CreateNewGame("Player", out string createError))
+            {
+                Debug.LogError("게임 결과를 저장할 데이터를 생성하지 못했습니다: " + createError, this);
+                return;
+            }
+        }
+
         var data = manager.CurrentData;
 
         finalScore = Mathf.Max(0, finalScore);
@@ -146,6 +187,10 @@ public class MinigameResultController : MonoBehaviour
 
     public void OnClickOK()
     {
+        IsPaused = false;
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+
         // 결과 음악 정지
         if (ResultMusic != null)
             ResultMusic.Stop();
