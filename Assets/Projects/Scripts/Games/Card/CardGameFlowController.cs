@@ -26,6 +26,7 @@ public class CardGameFlowController : MonoBehaviour
     private TMP_Text scoreText;
     private TMP_Text stageText;
     private TMP_Text timerText;
+    private GridLayoutGroup cardGrid;
     private float timeRemaining;
     private int stage;
     private int lives;
@@ -109,6 +110,7 @@ public class CardGameFlowController : MonoBehaviour
             matchingGame = GetComponent<CardMatchingGame>();
 
         gameCanvas = GetComponentInParent<Canvas>();
+        cardGrid = GetComponent<GridLayoutGroup>();
         if (matchingGame == null || gameCanvas == null)
         {
             Debug.LogError("CardGameFlowController requires a CardMatchingGame and a parent Canvas.", this);
@@ -264,6 +266,8 @@ public class CardGameFlowController : MonoBehaviour
             SetCardFace(index, false);
         }
 
+        UpdateCardGridLayout(cardCount);
+
         if (!matchingGame.InitializePairs(pairCount))
         {
             Debug.LogError("The card matching board could not be initialized.", this);
@@ -279,6 +283,37 @@ public class CardGameFlowController : MonoBehaviour
     private static int GetPairIdForCard(int cardIndex, int pairCount)
     {
         return cardIndex % pairCount;
+    }
+
+    private void UpdateCardGridLayout(int cardCount)
+    {
+        if (cardGrid == null)
+            return;
+
+        const int rowCount = 2;
+        int columnCount = Mathf.CeilToInt(cardCount / (float)rowCount);
+
+        cardGrid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+        cardGrid.constraintCount = columnCount;
+
+        RectTransform gridRect = cardGrid.GetComponent<RectTransform>();
+        float availableWidth = gridRect.rect.width -
+            cardGrid.padding.left - cardGrid.padding.right -
+            cardGrid.spacing.x * (columnCount - 1);
+        float availableHeight = gridRect.rect.height -
+            cardGrid.padding.top - cardGrid.padding.bottom -
+            cardGrid.spacing.y * (rowCount - 1);
+
+        if (availableWidth <= 0f || availableHeight <= 0f)
+            return;
+
+        float cardWidth = availableWidth / columnCount;
+        float cardHeight = availableHeight / rowCount;
+        cardWidth = Mathf.Min(cardWidth, cardHeight * (220f / 300f));
+        cardHeight = cardWidth * (300f / 220f);
+
+        cardGrid.cellSize = new Vector2(cardWidth, cardHeight);
+        cardGrid.childAlignment = TextAnchor.MiddleCenter;
     }
 
     private void SelectCard(int cardIndex)
