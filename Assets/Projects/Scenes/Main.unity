@@ -6541,7 +6541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c72e3ac113d3f5247ac88c7c54d8a5c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameDataManager
-  autoLoadSaveForDebug: 1
+  autoLoadSaveForDebug: 0
 --- !u!4 &1713587006
 Transform:
   m_ObjectHideFlags: 0
